@@ -909,3 +909,25 @@ button.art-bubble-avatar {
   }
   .help-sidebar a { white-space: nowrap; }
 }
+
+/* Help page — section icons */
+.help-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+.help-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+}
+.help-icon svg {
+  width: 20px;
+  height: 20px;
+}
