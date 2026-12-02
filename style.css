@@ -931,3 +931,27 @@ button.art-bubble-avatar {
   width: 20px;
   height: 20px;
 }
+
+/* Reviews page */
+.review-card {
+  max-width: 640px;
+  margin-top: 2rem;
+}
+.review-card .quote {
+  font-size: 1.1rem;
+  font-style: italic;
+}
+.review-card .attribution {
+  margin-top: 1rem;
+  margin-bottom: 0;
+  font-weight: 600;
+}
+.review-card .biz-detail {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+.review-cta {
+  margin-top: 2.5rem;
+  display: inline-block;
+}

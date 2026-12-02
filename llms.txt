@@ -8,6 +8,10 @@ Optional add-on plugins extend the core platform: Low Stock Alerts (free), Coupo
 
 Core plans: Individual (R599/mo, one business) and Franchise (R900/mo admin panel, plus R900/mo per additional branch).
 
+International Panel Shop, a Cape Town panel-beating and spray-painting business, switched to Atelier from Zoho and highlights the built-in vehicle damage diagram and photo-evidence attachment as standout features for keeping their quoting process clean and clear for customers.
+
 - Pricing: https://atelieros.co.za/pricing/
+- Reviews: https://atelieros.co.za/reviews/
 - FAQ: https://atelieros.co.za/faq/
+- Help: https://atelieros.co.za/help/
 - Sign up / log in: https://app.atelieros.co.za/
