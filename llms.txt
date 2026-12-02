@@ -12,6 +12,7 @@ International Panel Shop, a Cape Town panel-beating and spray-painting business,
 
 - Pricing: https://atelieros.co.za/pricing/
 - Reviews: https://atelieros.co.za/reviews/
+- Panel beaters: https://atelieros.co.za/panel-beaters/
 - FAQ: https://atelieros.co.za/faq/
 - Help: https://atelieros.co.za/help/
 - Sign up / log in: https://app.atelieros.co.za/
