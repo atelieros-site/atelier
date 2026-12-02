@@ -82,19 +82,17 @@
     --forest-900: var(--accent-dark, #163326);
     --forest-800: var(--accent, #1f4b38);
     --forest-100: var(--accent-soft, #e8f1ec);
-    --damage-red: #c65b45;
     --damage-red-dark: #a8402c;
   }
 
-  /* Hero Layout */
+  /* Natural Centered Hero Flow */
   .pb-hero {
-    padding: 2rem 0 2.5rem;
+    padding: 2.25rem 0 2.5rem;
   }
-  .pb-hero-grid {
-    display: grid;
-    grid-template-columns: 1fr 1.15fr;
-    gap: 2.25rem;
-    align-items: center;
+  .pb-hero-copy {
+    max-width: 740px;
+    margin: 0 auto 2.25rem;
+    text-align: center;
   }
   .pb-eyebrow {
     display: inline-flex;
@@ -106,9 +104,9 @@
     font-weight: 700;
     letter-spacing: 0.03em;
     text-transform: uppercase;
-    padding: 0.35rem 0.75rem;
+    padding: 0.35rem 0.85rem;
     border-radius: 999px;
-    margin-bottom: 1rem;
+    margin-bottom: 1.1rem;
   }
   .pb-eyebrow::before {
     content: "";
@@ -117,29 +115,40 @@
     border-radius: 50%;
     background: var(--forest-800);
   }
-  .pb-hero h1 {
-    font-size: clamp(1.95rem, 3.8vw, 2.85rem);
+  .pb-hero-copy h1 {
+    font-size: clamp(2rem, 4.4vw, 3.15rem);
     line-height: 1.12;
-    letter-spacing: -0.02em;
-    margin: 0 0 1rem;
+    letter-spacing: -0.025em;
+    margin: 0 0 1.1rem;
   }
-  .pb-hero .lead {
-    font-size: clamp(1rem, 1.5vw, 1.125rem);
+  .pb-hero-copy .lead {
+    font-size: clamp(1.05rem, 1.6vw, 1.2rem);
     line-height: 1.6;
-    margin-bottom: 1.5rem;
+    color: var(--muted);
+    max-width: 62ch;
+    margin: 0 auto 1.65rem;
+  }
+  .pb-hero-copy .cta-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
   }
   .pb-trust-note {
     margin-top: 0.9rem;
-    font-size: 0.84rem;
+    font-size: 0.85rem;
     color: var(--muted);
   }
 
-  /* Interactive Assessment Preview Card */
+  /* Large Car Showcase Stage */
   .pb-stage-card {
+    max-width: 960px;
+    margin: 0 auto;
     background: var(--panel, #ffffff);
     border: 1px solid var(--line, #e2e6e3);
-    border-radius: var(--radius, 14px);
-    box-shadow: var(--shadow, 0 12px 32px rgba(16, 36, 26, 0.07));
+    border-radius: var(--radius, 16px);
+    box-shadow: var(--shadow, 0 16px 40px rgba(16, 36, 26, 0.08));
     overflow: hidden;
   }
   .pb-stage-bar {
@@ -147,87 +156,57 @@
     align-items: center;
     justify-content: space-between;
     gap: 0.5rem;
-    padding: 0.75rem 1rem;
+    padding: 0.85rem 1.25rem;
     background: #f8faf9;
     border-bottom: 1px solid var(--line, #e2e6e3);
-    font-size: 0.8rem;
+    font-size: 0.85rem;
   }
   .pb-stage-title {
     font-weight: 700;
     color: var(--forest-900);
-    display: flex;
-    align-items: center;
-    gap: 0.45rem;
   }
   .pb-stage-badge {
     background: var(--forest-100);
     color: var(--forest-900);
     font-weight: 600;
-    font-size: 0.72rem;
-    padding: 0.2rem 0.55rem;
+    font-size: 0.76rem;
+    padding: 0.25rem 0.65rem;
     border-radius: 999px;
   }
   .pb-diagram-media {
-    position: relative;
     background: #ffffff;
-    aspect-ratio: 16 / 9;
+    padding: 0.5rem 1rem;
     display: flex;
     align-items: center;
     justify-content: center;
-    overflow: hidden;
   }
   .pb-diagram-media img {
     width: 100%;
-    height: 100%;
-    object-fit: contain;
+    max-width: 880px;
+    height: auto;
     display: block;
-  }
-  .pb-diagram-media svg.pb-dot-overlay {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-  }
-  .dmg-label-pill {
-    fill: var(--damage-red-dark);
-  }
-  .dmg-label {
-    font-size: 10.5px;
-    font-weight: 700;
-    fill: #ffffff;
-    letter-spacing: 0.03em;
-  }
-  .dmg-dot {
-    transform-box: fill-box;
-    transform-origin: center;
-    animation: dmg-pulse 2s ease-in-out infinite;
-  }
-  .dmg-dot.delay-1 { animation-delay: 0.6s; }
-  .dmg-dot.delay-2 { animation-delay: 1.2s; }
-  @keyframes dmg-pulse {
-    0%, 100% { transform: scale(1); opacity: 1; }
-    50% { transform: scale(1.45); opacity: 0.5; }
+    margin: 0 auto;
   }
   .pb-damage-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    padding: 0.75rem 1rem;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.85rem 1.25rem;
     background: #f8faf9;
     border-top: 1px solid var(--line, #e2e6e3);
   }
   .pb-tag {
     display: inline-flex;
     align-items: center;
-    gap: 0.35rem;
-    font-size: 0.78rem;
+    gap: 0.4rem;
+    font-size: 0.82rem;
     font-weight: 600;
     color: var(--forest-900);
     background: #ffffff;
     border: 1px solid var(--line, #e2e6e3);
     border-radius: 8px;
-    padding: 0.28rem 0.6rem;
+    padding: 0.35rem 0.7rem;
   }
   .pb-tag strong {
     color: var(--damage-red-dark);
@@ -236,24 +215,24 @@
 
   /* Workshop 3-Step Strip */
   .pb-workflow {
-    margin: 2.75rem 0;
-    padding: 1.75rem;
+    margin: 3rem 0;
+    padding: 2rem;
     background: var(--panel, #ffffff);
     border: 1px solid var(--line, #e2e6e3);
     border-radius: var(--radius, 14px);
     box-shadow: var(--shadow);
   }
   .pb-workflow-header {
-    margin-bottom: 1.25rem;
+    margin-bottom: 1.35rem;
   }
   .pb-workflow-header h2 {
-    margin: 0 0 0.25rem;
-    font-size: 1.35rem;
+    margin: 0 0 0.3rem;
+    font-size: 1.4rem;
   }
   .pb-workflow-header p {
     margin: 0;
     color: var(--muted);
-    font-size: 0.95rem;
+    font-size: 0.96rem;
   }
   .pb-steps {
     display: grid;
@@ -261,7 +240,7 @@
     gap: 1.25rem;
   }
   .pb-step {
-    padding: 1.1rem;
+    padding: 1.2rem;
     border-radius: 10px;
     background: #f8faf9;
     border: 1px solid var(--line, #e2e6e3);
@@ -270,24 +249,24 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 1.75rem;
-    height: 1.75rem;
+    width: 1.8rem;
+    height: 1.8rem;
     border-radius: 50%;
     background: var(--forest-800);
     color: #ffffff;
-    font-size: 0.82rem;
+    font-size: 0.84rem;
     font-weight: 700;
-    margin-bottom: 0.65rem;
+    margin-bottom: 0.7rem;
   }
   .pb-step h3 {
     margin: 0 0 0.35rem;
-    font-size: 1rem;
+    font-size: 1.02rem;
   }
   .pb-step p {
     margin: 0;
-    font-size: 0.9rem;
+    font-size: 0.92rem;
     color: var(--muted);
-    line-height: 1.5;
+    line-height: 1.55;
   }
 
   /* Forest Green Brand Callout Band */
@@ -386,10 +365,6 @@
 
   /* Responsive Breakpoints */
   @media (max-width: 900px) {
-    .pb-hero-grid {
-      grid-template-columns: 1fr;
-      gap: 1.75rem;
-    }
     .feature-grid {
       grid-template-columns: repeat(2, 1fr);
     }
@@ -399,15 +374,25 @@
     .pb-hero {
       padding: 1.25rem 0 1.75rem;
     }
-    .cta-row {
-      display: flex;
-      flex-direction: column;
-      gap: 0.65rem;
+    .pb-hero-copy {
+      text-align: left;
+      margin-bottom: 1.5rem;
     }
-    .cta-row a {
+    .pb-hero-copy .cta-row {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .pb-hero-copy .cta-row a {
       width: 100%;
       text-align: center;
       justify-content: center;
+    }
+    .pb-diagram-media {
+      padding: 0.25rem;
+    }
+    .pb-damage-tags {
+      justify-content: flex-start;
+      padding: 0.75rem 1rem;
     }
     .pb-steps,
     .feature-grid {
@@ -439,47 +424,29 @@
   <p class="breadcrumb"><a href="/">Home</a> / Panel Beaters</p>
 
   <section class="hero pb-hero">
-    <div class="pb-hero-grid">
-      <div class="hero-copy">
-        <span class="pb-eyebrow">Built for panel &amp; auto body shops</span>
-        <h1>Quotes that show the customer exactly where the damage is.</h1>
-        <p class="lead">Mark every scratch, dent and panel on a vehicle diagram, attach photos as evidence, and send a live online quote your customer can open on their phone — no more arguing over what was actually assessed.</p>
-        <div class="cta-row">
-          <a class="cta" href="https://app.atelieros.co.za/">Get started free</a>
-          <a class="ghost-cta" href="/pricing/">See pricing</a>
-        </div>
-        <p class="pb-trust-note">Built in South Africa for independent panel beaters &amp; spray painters.</p>
+    <div class="pb-hero-copy">
+      <span class="pb-eyebrow">Built for panel &amp; auto body shops</span>
+      <h1>Quotes that show the customer exactly where the damage is.</h1>
+      <p class="lead">Mark every scratch, dent and panel on a vehicle diagram, attach photos as evidence, and send a live online quote your customer can open on their phone — no more arguing over what was actually assessed.</p>
+      <div class="cta-row">
+        <a class="cta" href="https://app.atelieros.co.za/">Get started free</a>
+        <a class="ghost-cta" href="/pricing/">See pricing</a>
       </div>
+      <p class="pb-trust-note">Built in South Africa for independent panel beaters &amp; spray painters.</p>
+    </div>
 
-      <div class="pb-stage-card" aria-label="Interactive vehicle damage assessment preview">
-        <div class="pb-stage-bar">
-          <span class="pb-stage-title">Vehicle Damage Diagram</span>
-          <span class="pb-stage-badge">3 panels marked • Live Quote</span>
-        </div>
-        <div class="pb-diagram-media">
-          <img src="/panel-beaters/car-diagram.gif" alt="Vehicle damage diagram showing marked dents and scratches on an Atelier quote" loading="eager" />
-          <svg class="pb-dot-overlay" viewBox="0 0 560 315" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <!-- Left Rear (LR) -->
-            <circle cx="465" cy="168" r="10" class="dmg-dot" fill="#c65b45" stroke="#ffffff" stroke-width="2" />
-            <rect x="447" y="132" width="36" height="19" rx="5" class="dmg-label-pill" />
-            <text x="465" y="145" text-anchor="middle" class="dmg-label">LR</text>
-
-            <!-- Left Front (LF) -->
-            <circle cx="95" cy="162" r="10" class="dmg-dot delay-1" fill="#c65b45" stroke="#ffffff" stroke-width="2" />
-            <rect x="77" y="126" width="36" height="19" rx="5" class="dmg-label-pill" />
-            <text x="95" y="139" text-anchor="middle" class="dmg-label">LF</text>
-
-            <!-- Roof -->
-            <circle cx="280" cy="74" r="10" class="dmg-dot delay-2" fill="#c65b45" stroke="#ffffff" stroke-width="2" />
-            <rect x="256" y="38" width="48" height="19" rx="5" class="dmg-label-pill" />
-            <text x="280" y="51" text-anchor="middle" class="dmg-label">Roof</text>
-          </svg>
-        </div>
-        <div class="pb-damage-tags">
-          <span class="pb-tag"><strong>LF</strong> Left Front Fender — Dent</span>
-          <span class="pb-tag"><strong>LR</strong> Left Rear Quarter — Respray</span>
-          <span class="pb-tag"><strong>Roof</strong> Hail / Panel Pull</span>
-        </div>
+    <div class="pb-stage-card" aria-label="Vehicle damage assessment preview">
+      <div class="pb-stage-bar">
+        <span class="pb-stage-title">Vehicle Damage Diagram</span>
+        <span class="pb-stage-badge">Live Customer Quote Preview</span>
+      </div>
+      <div class="pb-diagram-media">
+        <img src="/panel-beaters/car-diagram.gif" alt="Animated vehicle showing marked damage locations on an Atelier quote" loading="eager" />
+      </div>
+      <div class="pb-damage-tags">
+        <span class="pb-tag"><strong>LF</strong> Left Front Fender — Dent</span>
+        <span class="pb-tag"><strong>LR</strong> Left Rear Quarter — Respray</span>
+        <span class="pb-tag"><strong>Roof</strong> Hail / Panel Pull</span>
       </div>
     </div>
   </section>
