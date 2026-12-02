@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Quoting & Invoicing Software for Panel Beaters | Atelier</title>
+<title>Quoting &amp; Invoicing Software for Panel Beaters | Atelier</title>
 <meta name="description" content="Atelier is quoting and invoicing software built for panel-beating and auto body shops — mark damage on a vehicle diagram, attach photo evidence, and send customers a live online quote." />
 <link rel="canonical" href="https://atelieros.co.za/panel-beaters/" />
 <meta property="og:type" content="website" />
@@ -78,27 +78,108 @@
 }
 </script>
 <style>
-  .pb-hero { padding: 3.5rem 0 1rem; }
+  :root {
+    --forest-900: var(--accent-dark, #163326);
+    --forest-800: var(--accent, #1f4b38);
+    --forest-100: var(--accent-soft, #e8f1ec);
+    --damage-red: #c65b45;
+    --damage-red-dark: #a8402c;
+  }
+
+  /* Hero Layout */
+  .pb-hero {
+    padding: 2rem 0 2.5rem;
+  }
   .pb-hero-grid {
     display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
-    gap: 1.5rem;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 2.25rem;
     align-items: center;
   }
-  @media (max-width: 860px) {
-    .pb-hero-grid { grid-template-columns: 1fr; }
-  }
-  .dmg-label {
-    font-size: 11px;
+  .pb-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: var(--forest-100);
+    color: var(--forest-900);
+    font-size: 0.8rem;
     font-weight: 700;
-    fill: #a8402c;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    margin-bottom: 1rem;
+  }
+  .pb-eyebrow::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--forest-800);
+  }
+  .pb-hero h1 {
+    font-size: clamp(1.95rem, 3.8vw, 2.85rem);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    margin: 0 0 1rem;
+  }
+  .pb-hero .lead {
+    font-size: clamp(1rem, 1.5vw, 1.125rem);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+  .pb-trust-note {
+    margin-top: 0.9rem;
+    font-size: 0.84rem;
+    color: var(--muted);
+  }
+
+  /* Interactive Assessment Preview Card */
+  .pb-stage-card {
+    background: var(--panel, #ffffff);
+    border: 1px solid var(--line, #e2e6e3);
+    border-radius: var(--radius, 14px);
+    box-shadow: var(--shadow, 0 12px 32px rgba(16, 36, 26, 0.07));
+    overflow: hidden;
+  }
+  .pb-stage-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    background: #f8faf9;
+    border-bottom: 1px solid var(--line, #e2e6e3);
+    font-size: 0.8rem;
+  }
+  .pb-stage-title {
+    font-weight: 700;
+    color: var(--forest-900);
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+  .pb-stage-badge {
+    background: var(--forest-100);
+    color: var(--forest-900);
+    font-weight: 600;
+    font-size: 0.72rem;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
   }
   .pb-diagram-media {
     position: relative;
+    background: #ffffff;
+    aspect-ratio: 16 / 9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
   }
   .pb-diagram-media img {
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: contain;
     display: block;
   }
   .pb-diagram-media svg.pb-dot-overlay {
@@ -106,21 +187,136 @@
     inset: 0;
     width: 100%;
     height: 100%;
+    pointer-events: none;
+  }
+  .dmg-label-pill {
+    fill: var(--damage-red-dark);
+  }
+  .dmg-label {
+    font-size: 10.5px;
+    font-weight: 700;
+    fill: #ffffff;
+    letter-spacing: 0.03em;
   }
   .dmg-dot {
     transform-box: fill-box;
     transform-origin: center;
-    animation: dmg-pulse 1.8s ease-in-out infinite;
+    animation: dmg-pulse 2s ease-in-out infinite;
   }
+  .dmg-dot.delay-1 { animation-delay: 0.6s; }
+  .dmg-dot.delay-2 { animation-delay: 1.2s; }
   @keyframes dmg-pulse {
     0%, 100% { transform: scale(1); opacity: 1; }
-    50% { transform: scale(1.4); opacity: 0.55; }
+    50% { transform: scale(1.45); opacity: 0.5; }
   }
+  .pb-damage-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    background: #f8faf9;
+    border-top: 1px solid var(--line, #e2e6e3);
+  }
+  .pb-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--forest-900);
+    background: #ffffff;
+    border: 1px solid var(--line, #e2e6e3);
+    border-radius: 8px;
+    padding: 0.28rem 0.6rem;
+  }
+  .pb-tag strong {
+    color: var(--damage-red-dark);
+    font-weight: 800;
+  }
+
+  /* Workshop 3-Step Strip */
+  .pb-workflow {
+    margin: 2.75rem 0;
+    padding: 1.75rem;
+    background: var(--panel, #ffffff);
+    border: 1px solid var(--line, #e2e6e3);
+    border-radius: var(--radius, 14px);
+    box-shadow: var(--shadow);
+  }
+  .pb-workflow-header {
+    margin-bottom: 1.25rem;
+  }
+  .pb-workflow-header h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1.35rem;
+  }
+  .pb-workflow-header p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .pb-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+  .pb-step {
+    padding: 1.1rem;
+    border-radius: 10px;
+    background: #f8faf9;
+    border: 1px solid var(--line, #e2e6e3);
+  }
+  .pb-step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 50%;
+    background: var(--forest-800);
+    color: #ffffff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    margin-bottom: 0.65rem;
+  }
+  .pb-step h3 {
+    margin: 0 0 0.35rem;
+    font-size: 1rem;
+  }
+  .pb-step p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  /* Forest Green Brand Callout Band */
+  .pb-brand-band {
+    background: var(--forest-900);
+    color: #ffffff;
+    border-radius: var(--radius, 14px);
+    padding: 2.25rem 2rem;
+    margin: 2.5rem 0 1.75rem;
+  }
+  .pb-brand-band h2 {
+    color: #ffffff;
+    margin: 0 0 0.6rem;
+    font-size: clamp(1.4rem, 2.6vw, 1.85rem);
+  }
+  .pb-brand-band p {
+    color: rgba(255, 255, 255, 0.86);
+    margin: 0;
+    max-width: 64ch;
+    font-size: 1.02rem;
+    line-height: 1.6;
+  }
+
+  /* Feature Grid */
   .feature-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 1.25rem;
-    margin-top: 1.5rem;
+    margin-top: 1.25rem;
   }
   .feature-card {
     background: var(--panel);
@@ -128,31 +324,105 @@
     border-radius: var(--radius);
     box-shadow: var(--shadow);
     padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
   }
   .feature-card .feature-icon {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 2.25rem;
-    height: 2.25rem;
+    width: 2.4rem;
+    height: 2.4rem;
     border-radius: 10px;
-    background: var(--accent-soft);
-    color: var(--accent-dark);
-    margin-bottom: 0.85rem;
+    background: var(--forest-100);
+    color: var(--forest-900);
+    margin-bottom: 0.9rem;
   }
   .feature-icon svg { width: 20px; height: 20px; }
-  .feature-card h3 { margin: 0 0 0.35rem; font-size: 1.02rem; }
-  .feature-card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 0; }
+  .feature-card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+  .feature-card p { color: var(--muted); font-size: 0.93rem; line-height: 1.55; margin: 0; }
+
+  /* Testimonial Upgrade */
+  .pb-review {
+    margin-top: 2.5rem;
+    border-left: 4px solid var(--forest-800);
+  }
+  .pb-stars {
+    color: var(--forest-800);
+    font-size: 0.95rem;
+    letter-spacing: 0.12em;
+    margin-bottom: 0.6rem;
+    font-weight: 700;
+  }
+
+  /* Final CTA */
   .pb-final-cta {
     text-align: center;
-    margin-top: 3rem;
-    padding: 2.5rem;
-    background: var(--panel);
-    border: 1px solid var(--line);
+    margin-top: 2.75rem;
+    padding: 2.5rem 1.5rem;
+    background: var(--forest-900);
+    color: #ffffff;
     border-radius: var(--radius);
     box-shadow: var(--shadow);
   }
-  .pb-final-cta h2 { margin-top: 0; }
+  .pb-final-cta h2 {
+    color: #ffffff;
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.5rem, 2.8vw, 2rem);
+  }
+  .pb-final-cta .lead {
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0 auto 1.5rem;
+    max-width: 46ch;
+  }
+  .pb-final-cta .cta {
+    background: #ffffff;
+    color: var(--forest-900);
+    font-weight: 700;
+  }
+  .pb-final-cta .cta:hover {
+    background: var(--forest-100);
+  }
+
+  /* Responsive Breakpoints */
+  @media (max-width: 900px) {
+    .pb-hero-grid {
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+    .feature-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .pb-hero {
+      padding: 1.25rem 0 1.75rem;
+    }
+    .cta-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .cta-row a {
+      width: 100%;
+      text-align: center;
+      justify-content: center;
+    }
+    .pb-steps,
+    .feature-grid {
+      grid-template-columns: 1fr;
+    }
+    .pb-workflow,
+    .pb-brand-band,
+    .pb-final-cta {
+      padding: 1.5rem 1.2rem;
+    }
+    .pb-stage-bar {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
 </style>
 </head>
 <body>
@@ -171,34 +441,79 @@
   <section class="hero pb-hero">
     <div class="pb-hero-grid">
       <div class="hero-copy">
-        <span class="eyebrow">Built for panel &amp; auto body shops</span>
+        <span class="pb-eyebrow">Built for panel &amp; auto body shops</span>
         <h1>Quotes that show the customer exactly where the damage is.</h1>
         <p class="lead">Mark every scratch, dent and panel on a vehicle diagram, attach photos as evidence, and send a live online quote your customer can open on their phone — no more arguing over what was actually assessed.</p>
         <div class="cta-row">
           <a class="cta" href="https://app.atelieros.co.za/">Get started free</a>
           <a class="ghost-cta" href="/pricing/">See pricing</a>
         </div>
+        <p class="pb-trust-note">Built in South Africa for independent panel beaters &amp; spray painters.</p>
       </div>
-      <div class="pb-diagram-media">
-          <img src="/panel-beaters/car-diagram.gif" alt="Animated car outline used to mark vehicle damage locations on an Atelier quote" loading="lazy" />
+
+      <div class="pb-stage-card" aria-label="Interactive vehicle damage assessment preview">
+        <div class="pb-stage-bar">
+          <span class="pb-stage-title">Vehicle Damage Diagram</span>
+          <span class="pb-stage-badge">3 panels marked • Live Quote</span>
+        </div>
+        <div class="pb-diagram-media">
+          <img src="/panel-beaters/car-diagram.gif" alt="Vehicle damage diagram showing marked dents and scratches on an Atelier quote" loading="eager" />
           <svg class="pb-dot-overlay" viewBox="0 0 560 315" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <circle cx="480" cy="165" r="9" class="dmg-dot" fill="#c65b45"/>
-            <text x="480" y="145" text-anchor="middle" class="dmg-label">LR</text>
-            <circle cx="75" cy="155" r="9" class="dmg-dot" fill="#c65b45"/>
-            <text x="75" y="135" text-anchor="middle" class="dmg-label">LF</text>
-            <circle cx="270" cy="60" r="9" class="dmg-dot" fill="#c65b45"/>
-            <text x="270" y="42" text-anchor="middle" class="dmg-label">Roof</text>
+            <!-- Left Rear (LR) -->
+            <circle cx="465" cy="168" r="10" class="dmg-dot" fill="#c65b45" stroke="#ffffff" stroke-width="2" />
+            <rect x="447" y="132" width="36" height="19" rx="5" class="dmg-label-pill" />
+            <text x="465" y="145" text-anchor="middle" class="dmg-label">LR</text>
+
+            <!-- Left Front (LF) -->
+            <circle cx="95" cy="162" r="10" class="dmg-dot delay-1" fill="#c65b45" stroke="#ffffff" stroke-width="2" />
+            <rect x="77" y="126" width="36" height="19" rx="5" class="dmg-label-pill" />
+            <text x="95" y="139" text-anchor="middle" class="dmg-label">LF</text>
+
+            <!-- Roof -->
+            <circle cx="280" cy="74" r="10" class="dmg-dot delay-2" fill="#c65b45" stroke="#ffffff" stroke-width="2" />
+            <rect x="256" y="38" width="48" height="19" rx="5" class="dmg-label-pill" />
+            <text x="280" y="51" text-anchor="middle" class="dmg-label">Roof</text>
           </svg>
+        </div>
+        <div class="pb-damage-tags">
+          <span class="pb-tag"><strong>LF</strong> Left Front Fender — Dent</span>
+          <span class="pb-tag"><strong>LR</strong> Left Rear Quarter — Respray</span>
+          <span class="pb-tag"><strong>Roof</strong> Hail / Panel Pull</span>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="difference">
-    <h2>Why panel shops are moving off generic quoting tools</h2>
-    <p class="lead">International Panel Shop switched from Zoho because it wasn't built around how a panel-beating assessment actually works. Atelier was.</p>
+  <section class="pb-workflow" aria-label="How Atelier works on the shop floor">
+    <div class="pb-workflow-header">
+      <h2>From walk-around assessment to paid invoice</h2>
+      <p>Designed to speed up intake in the bay and eliminate back-and-forth with vehicle owners.</p>
+    </div>
+    <div class="pb-steps">
+      <div class="pb-step">
+        <span class="pb-step-num">1</span>
+        <h3>Mark the vehicle diagram</h3>
+        <p>Tap damaged panels or type panel shorthand like <strong>LR</strong>, <strong>LF</strong>, or <strong>Roof</strong> during your intake walk-around.</p>
+      </div>
+      <div class="pb-step">
+        <span class="pb-step-num">2</span>
+        <h3>Attach bay photos</h3>
+        <p>Snap close-ups of dents, paint depth, or hidden damage on your phone and link them straight to the quote.</p>
+      </div>
+      <div class="pb-step">
+        <span class="pb-step-num">3</span>
+        <h3>Send via WhatsApp &amp; invoice</h3>
+        <p>Customers review the marked car and photos on mobile, accept online, and you convert to an invoice in one click.</p>
+      </div>
+    </div>
   </section>
 
-  <section>
+  <section class="pb-brand-band">
+    <h2>Why panel shops are moving off generic quoting tools</h2>
+    <p>International Panel Shop switched from Zoho because generic accounting software wasn't built around how a panel-beating assessment actually works. Atelier was.</p>
+  </section>
+
+  <section aria-label="Key features for panel beaters">
     <div class="feature-grid">
       <div class="feature-card">
         <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="6" rx="2"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11"/></svg></span>
@@ -233,7 +548,8 @@
     </div>
   </section>
 
-  <div class="card review-card">
+  <div class="card review-card pb-review">
+    <div class="pb-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
     <p class="quote">"We moved off Zoho because it just wasn't built for how we work. Atelier's vehicle damage diagram alone has made our quotes faster and clearer for customers — we can mark exactly where the damage is and attach photos as evidence, right on the quote."</p>
     <p class="attribution">Shop Manager, <a href="https://www.intpanelshop.co.za" target="_blank" rel="noopener">International Panel Shop</a></p>
     <p class="biz-detail">Panel-beating &amp; spray painting, Cape Town — <a href="/reviews/">read more reviews</a></p>
