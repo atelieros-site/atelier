@@ -81,27 +81,12 @@
   .pb-hero { padding: 3.5rem 0 1rem; }
   .pb-hero-grid {
     display: grid;
-    grid-template-columns: 0.95fr 1.05fr;
-    gap: 2rem;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 1.5rem;
     align-items: center;
   }
   @media (max-width: 860px) {
     .pb-hero-grid { grid-template-columns: 1fr; }
-  }
-  .pb-diagram-card {
-    background: var(--panel);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-    padding: 1.5rem;
-  }
-  .pb-diagram-card .pb-diagram-label {
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 0.75rem;
   }
   .dmg-label {
     font-size: 11px;
@@ -115,7 +100,6 @@
     width: 100%;
     height: auto;
     display: block;
-    border-radius: 10px;
   }
   .pb-diagram-media svg.pb-dot-overlay {
     position: absolute;
@@ -195,9 +179,7 @@
           <a class="ghost-cta" href="/pricing/">See pricing</a>
         </div>
       </div>
-      <div class="pb-diagram-card">
-        <p class="pb-diagram-label">Vehicle Damage Diagram</p>
-        <div class="pb-diagram-media">
+      <div class="pb-diagram-media">
           <img src="/panel-beaters/car-diagram.gif" alt="Animated car outline used to mark vehicle damage locations on an Atelier quote" loading="lazy" />
           <svg class="pb-dot-overlay" viewBox="0 0 560 315" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <circle cx="480" cy="165" r="9" class="dmg-dot" fill="#c65b45"/>
@@ -207,7 +189,6 @@
             <circle cx="270" cy="60" r="9" class="dmg-dot" fill="#c65b45"/>
             <text x="270" y="42" text-anchor="middle" class="dmg-label">Roof</text>
           </svg>
-        </div>
       </div>
     </div>
   </section>
