@@ -75,6 +75,22 @@
         "@type": "Answer",
         "text": "No. It works on any phone, tablet or computer with a browser - no extra hardware or installation required to assess and quote a vehicle."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Atelier support scanning a vehicle's license disc?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, via the License Disc OCR plugin. It scans the disc and uses AI to pull the registration, VIN and vehicle details straight onto the quote, instead of typing them in by hand."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can customers book a drop-off date from their quote?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, via the Online Bookings plugin. Customers can see open dates from their quote and book a slot themselves, or your office can book it for them."
+      }
     }
   ]
 }
@@ -412,6 +428,53 @@
   .feature-card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
   .feature-card p { color: var(--muted); font-size: 0.93rem; line-height: 1.55; margin: 0; }
 
+  /* Plugins */
+  .pb-plugins {
+    margin-top: 3rem;
+    text-align: center;
+  }
+  .pb-plugins h2 {
+    margin: 0 0 0.6rem;
+    font-size: 1.5rem;
+  }
+  .pb-plugins > .lead {
+    max-width: 62ch;
+    margin: 0 auto 1.5rem;
+  }
+  .pb-plugin-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+    text-align: left;
+  }
+  .pb-plugin-card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 1.5rem;
+  }
+  .pb-plugin-badge {
+    display: inline-block;
+    background: var(--forest-100);
+    color: var(--forest-900);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    margin-bottom: 0.7rem;
+  }
+  .pb-plugin-card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+  .pb-plugin-card p { margin: 0; color: var(--muted); font-size: 0.93rem; line-height: 1.55; }
+  .pb-plugin-cta {
+    margin-top: 1.5rem;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  .pb-plugin-cta a { font-weight: 600; }
+
   /* Testimonial Upgrade */
   .pb-review {
     margin-top: 2.5rem;
@@ -487,7 +550,8 @@
     }
     .pb-steps,
     .feature-grid,
-    .pb-pain-grid {
+    .pb-pain-grid,
+    .pb-plugin-grid {
       grid-template-columns: 1fr;
     }
     .pb-workflow,
@@ -631,6 +695,24 @@
         <p>Atelier is a Progressive Web App — install it on an iPhone or Android straight from the browser, no app store needed, and remove it just as easily.</p>
       </div>
     </div>
+  </section>
+
+  <section class="pb-plugins" aria-label="Optional plugins for panel beaters">
+    <h2>Need something specific to your workshop?</h2>
+    <p class="lead">Atelier isn't one-size-fits-all. These plugins extend the core platform for panel-beating workflows — and if you need something we don't have yet, we'll build it.</p>
+    <div class="pb-plugin-grid">
+      <div class="pb-plugin-card">
+        <span class="pb-plugin-badge">Plugin</span>
+        <h3>License Disc OCR</h3>
+        <p>Scan a vehicle's license disc and let AI pull the registration, VIN and vehicle details straight onto the quote — no manual typing, fewer mistakes.</p>
+      </div>
+      <div class="pb-plugin-card">
+        <span class="pb-plugin-badge">Plugin</span>
+        <h3>Online Bookings</h3>
+        <p>When a customer gets their quote, they can see open dates and book a slot themselves — or your office can book it for them.</p>
+      </div>
+    </div>
+    <p class="pb-plugin-cta">Don't see what you need? <a href="mailto:support@atelieros.co.za">Tell us what would help your workshop</a> — we add plugins based on real shop requests, not a cookie-cutter roadmap.</p>
   </section>
 
   <div class="card review-card pb-review">
