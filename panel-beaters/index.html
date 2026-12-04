@@ -59,6 +59,22 @@
         "@type": "Answer",
         "text": "General accounting and invoicing tools aren't built around vehicle assessments. Atelier adds a vehicle damage diagram, photo evidence attachments, and a live shareable online quote on top of standard quoting and invoicing, which panel shops have found keeps their process clearer for customers."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I install Atelier as an app on my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Atelier is a Progressive Web App, so your team can install it on an iPhone or Android phone straight from the browser - no app store needed. It behaves like any other app icon on the home screen, and can be removed the same way too."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need special equipment to use the Vehicle Damage Diagram?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It works on any phone, tablet or computer with a browser - no extra hardware or installation required to assess and quote a vehicle."
+      }
     }
   ]
 }
@@ -70,11 +86,45 @@
   "itemReviewed": {
     "@type": "SoftwareApplication",
     "name": "Atelier",
-    "applicationCategory": "BusinessApplication"
+    "applicationCategory": "BusinessApplication",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5",
+      "reviewCount": "1",
+      "bestRating": "5"
+    }
   },
   "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
   "author": { "@type": "Organization", "name": "International Panel Shop", "url": "https://www.intpanelshop.co.za" },
   "reviewBody": "We moved off Zoho because it just wasn't built for how we work. Atelier's vehicle damage diagram alone has made our quotes faster and clearer for customers - we can mark exactly where the damage is and attach photos as evidence, right on the quote. It keeps our whole process a lot cleaner."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How Atelier works for panel beaters",
+  "description": "From vehicle damage assessment to a paid invoice, using Atelier's quoting and invoicing tools.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Mark the vehicle diagram",
+      "text": "Tap damaged panels or type panel shorthand like LR, LF, or Roof during your intake walk-around."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Attach bay photos",
+      "text": "Snap close-ups of dents, paint depth, or hidden damage on your phone and link them straight to the quote."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Send via WhatsApp and invoice",
+      "text": "Customers review the marked car and photos on mobile, accept online, and you convert to an invoice in one click."
+    }
+  ]
 }
 </script>
 <style>
@@ -211,6 +261,40 @@
   .pb-tag strong {
     color: var(--damage-red-dark);
     font-weight: 800;
+  }
+
+  /* Problem / Pain Points */
+  .pb-problem {
+    max-width: 900px;
+    margin: 3rem auto 0;
+    text-align: center;
+  }
+  .pb-problem h2 {
+    margin: 0 0 1.25rem;
+    font-size: 1.5rem;
+  }
+  .pb-pain-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    text-align: left;
+  }
+  .pb-pain {
+    padding: 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #f8faf9;
+  }
+  .pb-pain h3 {
+    margin: 0 0 0.4rem;
+    font-size: 1rem;
+    color: var(--forest-900);
+  }
+  .pb-pain p {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--muted);
+    line-height: 1.55;
   }
 
   /* Workshop 3-Step Strip */
@@ -395,7 +479,8 @@
       padding: 0.75rem 1rem;
     }
     .pb-steps,
-    .feature-grid {
+    .feature-grid,
+    .pb-pain-grid {
       grid-template-columns: 1fr;
     }
     .pb-workflow,
@@ -447,6 +532,24 @@
         <span class="pb-tag"><strong>LF</strong> Left Front Fender — Dent</span>
         <span class="pb-tag"><strong>LR</strong> Left Rear Quarter — Respray</span>
         <span class="pb-tag"><strong>Roof</strong> Hail / Panel Pull</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="pb-problem" aria-label="Common panel-beating workshop frustrations">
+    <h2>Sound familiar?</h2>
+    <div class="pb-pain-grid">
+      <div class="pb-pain">
+        <h3>Lost paperwork</h3>
+        <p>A handwritten quote goes missing, and now you're re-assessing a car you already looked at yesterday.</p>
+      </div>
+      <div class="pb-pain">
+        <h3>"What's the status?" calls</h3>
+        <p>Customers phoning or WhatsApping to ask where their car is in the queue, instead of just checking a link.</p>
+      </div>
+      <div class="pb-pain">
+        <h3>Disputes over what was damaged</h3>
+        <p>A customer questions the assessment because the only record of it was a conversation at drop-off.</p>
       </div>
     </div>
   </section>
@@ -511,6 +614,11 @@
         <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
         <h3>Status at a glance</h3>
         <p>See draft, sent, accepted and paid status across every job, without digging through email threads.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 7v6"/><path d="M9 10l3 3 3-3"/><path d="M11 18h2"/></svg></span>
+        <h3>Works like an app on any phone</h3>
+        <p>Atelier is a Progressive Web App — install it on an iPhone or Android straight from the browser, no app store needed, and remove it just as easily.</p>
       </div>
     </div>
   </section>
