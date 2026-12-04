@@ -62,8 +62,24 @@ header nav a:last-child {
   padding: 0.55rem 1.1rem;
   border-radius: 999px;
   font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 header nav a:last-child:hover { background: var(--accent-dark); }
+
+@media (max-width: 640px) {
+  header {
+    flex-wrap: wrap;
+    row-gap: 0.75rem;
+    padding: 1rem 1.25rem;
+  }
+  header nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.85rem 1.25rem;
+  }
+}
 
 main { max-width: 1100px; margin: 0 auto; padding: 0 2rem 5rem; }
 
