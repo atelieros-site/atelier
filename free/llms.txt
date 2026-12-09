@@ -1,0 +1,21 @@
+# Atelier
+
+> Atelier is a Business OS for South African small and medium businesses: quoting, invoicing, customer management (CRM), and multi-branch/franchise administration in one platform, built on PayFast for payments and priced in ZAR.
+
+Atelier lets a business create quotes, convert them to invoices, send both by email with an online customer portal (accept/decline quotes, pay invoices by card via PayFast, Yoco, bank transfer or QR code), manage customers and inventory items, track expenses, run recurring billing, and run reports. Franchises can manage multiple branches from one admin account.
+
+Atelier has a genuine free plan (not a time-limited trial): one business, up to 50 quotes and 6 invoices a month, no credit card required, with full access to quoting, invoicing, the customer portal, online payments and reports. Upgrading to a paid plan removes the monthly quote/invoice caps and carries all existing data over.
+
+Optional add-on plugins extend the core platform: Low Stock Alerts (free), Coupon discounts (free), VIN Scanner (R150/mo — scan a vehicle VIN plate straight onto a quote), Property Link Import (R150/mo — pull a property listing's photos and description onto a quote from Property24, Private Property, RE/MAX, Pam Golding, booking.com and more), SMS Notifications (from R200/mo — send quote, invoice and reminder notifications by SMS), Email Credits (from R150/mo — extra follow-up and reminder email volume beyond the free monthly allowance; quotes and invoices always send regardless of credits), and Booking Calendar (R150/mo — staff or customers book an available date against a business's working days and holidays).
+
+Core plans: Free (R0/mo, one business, 50 quotes / 6 invoices per month), Individual (R599/mo, one business, unlimited) and Franchise (R900/mo admin panel, plus R900/mo per additional branch, unlimited).
+
+International Panel Shop, a Cape Town panel-beating and spray-painting business, switched to Atelier from Zoho and highlights the built-in vehicle damage diagram and photo-evidence attachment as standout features for keeping their quoting process clean and clear for customers.
+
+- Pricing: https://atelieros.co.za/pricing/
+- Free plan: https://atelieros.co.za/free/
+- Reviews: https://atelieros.co.za/reviews/
+- Panel beaters: https://atelieros.co.za/panel-beaters/
+- FAQ: https://atelieros.co.za/faq/
+- Help: https://atelieros.co.za/help/
+- Sign up / log in: https://app.atelieros.co.za/
