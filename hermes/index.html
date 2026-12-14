@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hermes — Atelier's AI Agent, and the Rules It Runs Under</title>
+<meta name="description" content="Hermes is Atelier's self-hosted AI agent layer, currently in closed testing. This page documents what it is and the fixed rules it operates under: scoped to one business, never executes anything with real-world cost, only ever raises tasks for a human to approve." />
+<link rel="canonical" href="https://atelieros.co.za/hermes/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Hermes — Atelier's AI Agent, and the Rules It Runs Under" />
+<meta property="og:description" content="What Hermes is, and the fixed rules it operates under: scoped to one business, task-only, never executes anything with real-world cost." />
+<meta property="og:url" content="https://atelieros.co.za/hermes/" />
+<link rel="icon" type="image/png" href="/atelier-icon-v2.png" />
+<link rel="apple-touch-icon" href="/favicon-180.png" />
+<link rel="stylesheet" href="/style.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://atelieros.co.za/" },
+    { "@type": "ListItem", "position": 2, "name": "Hermes", "item": "https://atelieros.co.za/hermes/" }
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+  <span class="logo"><a href="/" style="color:inherit">Atelier</a></span>
+  <nav>
+    <a href="/pricing/">Pricing</a>
+    <a href="/reviews/">Reviews</a>
+    <a href="/faq/">FAQ</a>
+    <a href="https://app.atelieros.co.za/">Sign in</a>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="/">Home</a> / Hermes</p>
+  <h1>Hermes: the rules an AI agent follows inside your business</h1>
+  <p class="lead">Hermes is Atelier's self-hosted AI agent layer — a step beyond Art, the navigation assistant already built into every account. Where Art helps you find your way around Atelier, Hermes is meant to reason across your whole business: quotes, customers, documents, bookkeeping. It's currently in closed testing against a single real business and isn't available to tenants yet. We're publishing the rules it's being built to run under now, before it ships, rather than after — so there's a public record of what it will and won't do on its own.</p>
+
+  <section class="help-section">
+    <h2>What Hermes is</h2>
+    <p>Hermes runs as its own dedicated instance per business — never shared, never cross-tenant. Its memory, its access, and its history belong to that one business alone. It's built on Nous Research's open-source hermes-agent, self-hosted by Atelier rather than run through a third party, with each business choosing and supplying its own AI provider key (bring-your-own-key).</p>
+    <p>By default, Hermes has no access to a shell, terminal, code execution, cron jobs, or browser automation. No business needs those to run quoting, invoicing, or CRM, so none of it is switched on. What Hermes can do is read and reason over data already in Atelier, with a narrow, explicit set of tools — nothing more unless a business account deliberately extends it.</p>
+  </section>
+
+  <section class="help-section">
+    <h2>The rules it runs under</h2>
+    <p>These are fixed, not configurable away by a prompt or a clever request. They're the same rules whether Hermes is reading a quote, a customer record, or anything else in the account:</p>
+    <ol>
+      <li><strong>Scoped to one business, always.</strong> Hermes never reasons about or acts on any business other than the one it's attached to.</li>
+      <li><strong>It can propose. It can't execute.</strong> Hermes may raise a task for a human to review. It never carries out anything with a real-world cost or an external effect on its own — no payments, no messages sent, no settings changed, no bookings confirmed, no quote accepted or declined on a customer's behalf.</li>
+      <li><strong>Every task names its own evidence.</strong> What triggered it, what it's suggesting, and whether the underlying fact came from something told to it directly, something it found researching, or something it inferred itself — never blended together without saying which.</li>
+      <li><strong>It can draft. It can't send.</strong> Hermes may prepare a message or reply for a human to review and send. It never sends on its own.</li>
+      <li><strong>Nothing financial happens without a person deciding it.</strong> No credit approvals, no payment processing, no discount decisions — not even as a suggestion to go ahead, only ever as something flagged for a person to decide.</li>
+      <li><strong>Stale is said out loud.</strong> If something might be out of date — a price, a policy, an offer — Hermes says so rather than stating it with the same confidence as something current.</li>
+      <li><strong>Not every observation becomes a task.</strong> Hermes is built to raise what's genuinely worth a person's attention, not flood an account with notices for the sake of it.</li>
+    </ol>
+  </section>
+
+  <section class="help-section">
+    <h2>Where it stands today</h2>
+    <p>Hermes is being tested hands-on against one real business before any part of it is wired into Atelier itself — proving out tool access, task judgment, and factual accuracy first, in an isolated environment that touches no other account. It isn't a toggle in any Atelier business yet, and there's no date set for when it will be.</p>
+    <p>Interested in being one of the first businesses to try it once it's ready? <a href="mailto:support@atelieros.co.za">Email support@atelieros.co.za</a> and we'll keep you posted.</p>
+  </section>
+</main>
+<footer>
+  <a href="/pricing/">Pricing</a>
+  <a href="/reviews/">Reviews</a>
+  <a href="/faq/">FAQ</a>
+  <a href="/help/">Help</a>
+  <a href="/resilience/">Resilience</a>
+  <a href="https://app.atelieros.co.za/terms">Terms</a>
+  <a href="https://app.atelieros.co.za/privacy">Privacy</a>
+  <span>support@atelieros.co.za</span>
+</footer>
+</body>
+</html>
