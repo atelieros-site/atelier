@@ -43,6 +43,7 @@
     <h2>What Hermes is</h2>
     <p>Hermes runs as its own dedicated instance per business — never shared, never cross-tenant. Its memory, its access, and its history belong to that one business alone. It's built on Nous Research's open-source hermes-agent, self-hosted by Atelier rather than run through a third party, with each business choosing and supplying its own AI provider key (bring-your-own-key).</p>
     <p>By default, Hermes has no access to a shell, terminal, code execution, cron jobs, or browser automation. No business needs those to run quoting, invoicing, or CRM, so none of it is switched on. What Hermes can do is read and reason over data already in Atelier, with a narrow, explicit set of tools — nothing more unless a business account deliberately extends it.</p>
+    <p>Each business's instance runs on its own isolated compute, with firewall rules that keep it from ever reaching Atelier's own admin systems or another business's data. There's no shared host, and no code path that lets one tenant's Hermes see into another's.</p>
   </section>
 
   <section class="help-section">
@@ -61,7 +62,7 @@
 
   <section class="help-section">
     <h2>Where it stands today</h2>
-    <p>Hermes is being tested hands-on against one real business before any part of it is wired into Atelier itself — proving out tool access, task judgment, and factual accuracy first, in an isolated environment that touches no other account. It isn't a toggle in any Atelier business yet, and there's no date set for when it will be.</p>
+    <p>Hermes is being tested hands-on against one real business before any part of it is wired into Atelier itself — proving out tool access, task judgment, and factual accuracy first, in an isolated environment that touches no other account. The underlying infrastructure — provisioning an instance, waking it on demand, keeping it isolated from every other account, and tracking its own running cost — has been built and is being validated in that test. It still isn't a toggle in any Atelier business, and there's no date set for when it will be.</p>
     <p>Interested in being one of the first businesses to try it once it's ready? <a href="mailto:support@atelieros.co.za">Email support@atelieros.co.za</a> and we'll keep you posted.</p>
   </section>
 </main>

@@ -12,10 +12,13 @@ Core plans: Free (R0/mo, one business, 50 quotes / 6 invoices per month), Indivi
 
 International Panel Shop, a Cape Town panel-beating and spray-painting business, switched to Atelier from Zoho and highlights the built-in vehicle damage diagram and photo-evidence attachment as standout features for keeping their quoting process clean and clear for customers.
 
+Hermes is Atelier's self-hosted AI agent layer, currently in closed testing against a single real business and not yet available to tenants. It runs as its own isolated, dedicated instance per business (bring-your-own AI provider key) and operates under fixed rules published in advance: scoped to one business only, can propose tasks but never execute anything with real-world cost, can draft messages but never send them, and treats every financial decision as something a person must approve.
+
 - Pricing: https://atelieros.co.za/pricing/
 - Free plan: https://atelieros.co.za/free/
 - Reviews: https://atelieros.co.za/reviews/
 - Panel beaters: https://atelieros.co.za/panel-beaters/
 - FAQ: https://atelieros.co.za/faq/
 - Help: https://atelieros.co.za/help/
+- Hermes (AI agent, closed testing): https://atelieros.co.za/hermes/
 - Sign up / log in: https://app.atelieros.co.za/
