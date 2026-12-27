@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Quoting, Invoicing &amp; Client Portals for Estate Agencies | Atelier</title>
+<meta name="description" content="Atelier is business software for estate agencies and property practitioners — one file per deal for mandates, offers and FICA documents, a live portal for buyers and sellers, and commission invoicing in one click." />
+<link rel="canonical" href="https://atelieros.co.za/property-sales/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Atelier for Estate Agencies" />
+<meta property="og:description" content="One file per deal, a live client portal, and commission invoicing — built for how property sales actually move." />
+<meta property="og:url" content="https://atelieros.co.za/property-sales/" />
+<link rel="icon" type="image/png" href="/atelier-icon-v2.png" />
+<link rel="apple-touch-icon" href="/favicon-180.png" />
+<link rel="stylesheet" href="/style.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://atelieros.co.za/" },
+    { "@type": "ListItem", "position": 2, "name": "Property Sales", "item": "https://atelieros.co.za/property-sales/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can Atelier handle mandates, offers to purchase and FICA documents for a property deal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Documents live in a searchable vault per customer, so a mandate, an offer to purchase, FICA paperwork and a title deed can all sit against the same deal instead of being scattered across email and WhatsApp."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a buyer or seller check the status of a deal without phoning the agency?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every quote and invoice has a live online link the buyer or seller can open on their phone to see current status, rather than calling or messaging the agent to ask."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we invoice commission and admin fees once a deal is done?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. An accepted quote converts straight into an invoice in one click, so there's one authoritative document for the fee rather than a quote and a separate invoice drifting out of sync."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Atelier work for an agency with more than one office or branch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Atelier's franchise/branch model gives each office its own mini dashboard under one head-office account, so a principal can see across every branch without juggling separate logins."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we track our own fields, like erf number or listing reference, on a deal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Custom fields are free and unlimited, so an agency can track whatever it needs against a quote or invoice — property address, erf number, listing reference, or anything else — without waiting on a feature request."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can buyers book a viewing from their quote?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, via the Online Bookings plugin. Buyers can see open viewing slots and book one themselves, or the agency can book it on their behalf."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How Atelier works for an estate agency",
+  "description": "From opening a deal file to an invoiced commission, using Atelier's quoting, documents and invoicing tools.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Open the file",
+      "text": "Create the deal with whatever custom fields your agency tracks — property address, erf number, listing price."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Keep every document in one place",
+      "text": "Mandate, offer to purchase, FICA and title deed all live in the Documents Vault against that one deal."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Share progress and invoice",
+      "text": "Buyer or seller gets a live link to check status themselves, and the commission or admin fee converts to an invoice in one click once the deal closes."
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --forest-900: var(--accent-dark, #163326);
+    --forest-800: var(--accent, #1f4b38);
+    --forest-100: var(--accent-soft, #e8f1ec);
+    --gold-dark: #9a7324;
+  }
+
+  .ps-hero { padding: 2.25rem 0 2.5rem; }
+  .ps-hero-copy { max-width: 740px; margin: 0 auto 2.25rem; text-align: center; }
+  .ps-eyebrow {
+    display: inline-flex; align-items: center; gap: 0.45rem;
+    background: var(--forest-100); color: var(--forest-900);
+    font-size: 0.8rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase;
+    padding: 0.35rem 0.85rem; border-radius: 999px; margin-bottom: 1.1rem;
+  }
+  .ps-eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--forest-800); }
+  .ps-hero-copy h1 { font-size: clamp(2rem, 4.4vw, 3.15rem); line-height: 1.12; letter-spacing: -0.025em; margin: 0 0 1.1rem; }
+  .ps-hero-copy .lead { font-size: clamp(1.05rem, 1.6vw, 1.2rem); line-height: 1.6; color: var(--muted); max-width: 62ch; margin: 0 auto 1.65rem; }
+  .ps-hero-copy .cta-row { display: flex; justify-content: center; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+  .ps-trust-note { margin-top: 0.9rem; font-size: 0.85rem; color: var(--muted); }
+
+  .ps-stage-card {
+    max-width: 960px; margin: 0 auto; background: var(--panel, #ffffff);
+    border: 1px solid var(--line, #e2e6e3); border-radius: var(--radius, 16px);
+    box-shadow: var(--shadow, 0 16px 40px rgba(16, 36, 26, 0.08)); overflow: hidden;
+  }
+  .ps-stage-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+    padding: 0.85rem 1.25rem; background: #f8faf9; border-bottom: 1px solid var(--line, #e2e6e3); font-size: 0.85rem;
+  }
+  .ps-stage-title { font-weight: 700; color: var(--forest-900); }
+  .ps-stage-badge { background: var(--forest-100); color: var(--forest-900); font-weight: 600; font-size: 0.76rem; padding: 0.25rem 0.65rem; border-radius: 999px; }
+  .ps-diagram-media { background: #ffffff; padding: 1.5rem 1.5rem 0.5rem; }
+
+  .ps-pipeline { display: flex; align-items: center; gap: 0; margin-bottom: 1.25rem; }
+  .ps-pipe-stage {
+    flex: 1; text-align: center; font-size: 0.78rem; font-weight: 700; color: var(--muted);
+    padding-bottom: 0.6rem; border-bottom: 3px solid var(--line, #e2e6e3); position: relative;
+  }
+  .ps-pipe-stage.is-active { color: var(--forest-900); border-color: var(--forest-800); }
+  .ps-pipe-stage.is-active::after {
+    content: ""; position: absolute; bottom: -6px; left: 50%; transform: translateX(-50%);
+    width: 10px; height: 10px; border-radius: 50%; background: var(--forest-800);
+    animation: ps-pulse 1.8s ease-in-out infinite;
+  }
+  @keyframes ps-pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(31,75,56,0.45); }
+    50% { box-shadow: 0 0 0 7px rgba(31,75,56,0); }
+  }
+  .ps-pipe-stage.is-done { color: var(--forest-800); }
+
+  .ps-file-card {
+    display: flex; gap: 1.5rem; align-items: flex-start; padding: 1.25rem 0 1.75rem;
+  }
+  .ps-house { flex-shrink: 0; width: 180px; }
+  .ps-house svg { width: 100%; height: auto; }
+  .ps-file-details { flex: 1; min-width: 0; }
+  .ps-file-details .ps-addr { font-weight: 700; font-size: 1.05rem; color: var(--forest-900); margin: 0 0 0.2rem; }
+  .ps-file-details .ps-meta { font-size: 0.85rem; color: var(--muted); margin: 0 0 1rem; }
+  .ps-doc-tags { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+  .ps-tag {
+    display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.82rem; font-weight: 600;
+    color: var(--forest-900); background: #f8faf9; border: 1px solid var(--line, #e2e6e3); border-radius: 8px; padding: 0.35rem 0.7rem;
+  }
+  .ps-tag svg { width: 14px; height: 14px; color: var(--forest-800); }
+
+  .ps-problem { max-width: 900px; margin: 3rem auto 0; text-align: center; }
+  .ps-problem h2 { margin: 0 0 1.25rem; font-size: 1.5rem; }
+  .ps-pain-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; text-align: left; }
+  .ps-pain { padding: 1.25rem; border: 1px solid var(--line); border-radius: 10px; background: #f8faf9; }
+  .ps-pain h3 { margin: 0 0 0.4rem; font-size: 1rem; color: var(--forest-900); }
+  .ps-pain p { margin: 0 0 0.6rem; font-size: 0.92rem; color: var(--muted); line-height: 1.55; }
+  .ps-pain .ps-fix { margin: 0; font-size: 0.86rem; font-weight: 600; color: var(--forest-800); line-height: 1.5; }
+
+  .ps-workflow { margin: 3rem 0; padding: 2rem; background: var(--panel, #ffffff); border: 1px solid var(--line, #e2e6e3); border-radius: var(--radius, 14px); box-shadow: var(--shadow); }
+  .ps-workflow-header { margin-bottom: 1.35rem; }
+  .ps-workflow-header h2 { margin: 0 0 0.3rem; font-size: 1.4rem; }
+  .ps-workflow-header p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+  .ps-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+  .ps-step { padding: 1.2rem; border-radius: 10px; background: #f8faf9; border: 1px solid var(--line, #e2e6e3); }
+  .ps-step-num {
+    display: inline-flex; align-items: center; justify-content: center; width: 1.8rem; height: 1.8rem;
+    border-radius: 50%; background: var(--forest-800); color: #ffffff; font-size: 0.84rem; font-weight: 700; margin-bottom: 0.7rem;
+  }
+  .ps-step h3 { margin: 0 0 0.35rem; font-size: 1.02rem; }
+  .ps-step p { margin: 0; font-size: 0.92rem; color: var(--muted); line-height: 1.55; }
+
+  .ps-brand-band { background: var(--forest-900); color: #ffffff; border-radius: var(--radius, 14px); padding: 2.25rem 2rem; margin: 2.5rem 0 1.75rem; }
+  .ps-brand-band h2 { color: #ffffff; margin: 0 0 0.6rem; font-size: clamp(1.4rem, 2.6vw, 1.85rem); }
+  .ps-brand-band p { color: rgba(255, 255, 255, 0.86); margin: 0; max-width: 64ch; font-size: 1.02rem; line-height: 1.6; }
+
+  .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 1.25rem; }
+  .feature-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.5rem; display: flex; flex-direction: column; }
+  .feature-card .feature-icon { display: inline-flex; align-items: center; justify-content: center; width: 2.4rem; height: 2.4rem; border-radius: 10px; background: var(--forest-100); color: var(--forest-900); margin-bottom: 0.9rem; }
+  .feature-icon svg { width: 20px; height: 20px; }
+  .feature-card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+  .feature-card p { color: var(--muted); font-size: 0.93rem; line-height: 1.55; margin: 0; }
+
+  .ps-plugins { margin-top: 3rem; text-align: center; }
+  .ps-plugins h2 { margin: 0 0 0.6rem; font-size: 1.5rem; }
+  .ps-plugins > .lead { max-width: 62ch; margin: 0 auto 1.5rem; }
+  .ps-plugin-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; text-align: left; }
+  .ps-plugin-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.5rem; }
+  .ps-plugin-badge { display: inline-block; background: var(--forest-100); color: var(--forest-900); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.2rem 0.6rem; border-radius: 999px; margin-bottom: 0.7rem; }
+  .ps-plugin-card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+  .ps-plugin-card p { margin: 0; color: var(--muted); font-size: 0.93rem; line-height: 1.55; }
+  .ps-plugin-cta { margin-top: 1.5rem; font-size: 0.95rem; color: var(--muted); }
+  .ps-plugin-cta a { font-weight: 600; }
+
+  .ps-final-cta { text-align: center; margin-top: 2.75rem; padding: 2.5rem 1.5rem; background: var(--forest-900); color: #ffffff; border-radius: var(--radius); box-shadow: var(--shadow); }
+  .ps-final-cta h2 { color: #ffffff; margin: 0 0 0.5rem; font-size: clamp(1.5rem, 2.8vw, 2rem); }
+  .ps-final-cta .lead { color: rgba(255, 255, 255, 0.85); margin: 0 auto 1.5rem; max-width: 46ch; }
+  .ps-final-cta .cta { background: #ffffff; color: var(--forest-900); font-weight: 700; }
+  .ps-final-cta .cta:hover { background: var(--forest-100); }
+
+  @media (max-width: 900px) { .feature-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 640px) {
+    .ps-hero { padding: 1.25rem 0 1.75rem; }
+    .ps-hero-copy { text-align: left; margin-bottom: 1.5rem; }
+    .ps-hero-copy .cta-row { flex-direction: column; align-items: stretch; }
+    .ps-hero-copy .cta-row a { width: 100%; text-align: center; justify-content: center; }
+    .ps-file-card { flex-direction: column; }
+    .ps-house { width: 140px; margin: 0 auto; }
+    .ps-steps, .feature-grid, .ps-pain-grid, .ps-plugin-grid { grid-template-columns: 1fr; }
+    .ps-workflow, .ps-brand-band, .ps-final-cta { padding: 1.5rem 1.2rem; }
+    .ps-stage-bar { flex-direction: column; align-items: flex-start; }
+    .ps-pipeline { flex-wrap: wrap; gap: 0.5rem 0; }
+    .ps-pipe-stage { flex: 1 1 45%; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <span class="logo"><a href="/" style="color:inherit">Atelier</a></span>
+  <nav>
+    <a href="/pricing/">Pricing</a>
+    <a href="/reviews/">Reviews</a>
+    <a href="/faq/">FAQ</a>
+    <a href="https://app.atelieros.co.za/">Sign in</a>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="/">Home</a> / Property Sales</p>
+
+  <section class="hero ps-hero">
+    <div class="ps-hero-copy">
+      <span class="ps-eyebrow">Built for estate agencies &amp; property practitioners</span>
+      <h1>One file per deal, not six different inboxes.</h1>
+      <p class="lead">Mandates, offers to purchase, FICA documents and commission invoices for every listing — in one searchable place, with a live link your buyer or seller can check themselves instead of phoning the office.</p>
+      <div class="cta-row">
+        <a class="cta" href="https://app.atelieros.co.za/">Get started free</a>
+        <a class="ghost-cta" href="/pricing/">See pricing</a>
+      </div>
+      <p class="ps-trust-note">Built in South Africa for independent agencies and multi-branch practices alike.</p>
+    </div>
+
+    <div class="ps-stage-card" aria-label="Property deal file preview">
+      <div class="ps-stage-bar">
+        <span class="ps-stage-title">Deal File — 14 Rietvlei Close</span>
+        <span class="ps-stage-badge">Live Buyer/Seller Portal</span>
+      </div>
+      <div class="ps-diagram-media">
+        <div class="ps-pipeline" aria-hidden="true">
+          <span class="ps-pipe-stage is-done">Listed</span>
+          <span class="ps-pipe-stage is-done">Offer Received</span>
+          <span class="ps-pipe-stage is-active">Under Offer</span>
+          <span class="ps-pipe-stage">Sold / Transferred</span>
+        </div>
+        <div class="ps-file-card">
+          <div class="ps-house">
+            <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 85L100 25L180 85" stroke="#1f4b38" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="38" y="85" width="124" height="65" rx="3" stroke="#1f4b38" stroke-width="5" fill="#e8f1ec"/>
+              <rect x="88" y="105" width="24" height="45" stroke="#1f4b38" stroke-width="5" fill="#ffffff"/>
+              <rect x="50" y="98" width="20" height="20" stroke="#1f4b38" stroke-width="4" fill="#ffffff"/>
+              <rect x="130" y="98" width="20" height="20" stroke="#1f4b38" stroke-width="4" fill="#ffffff"/>
+              <rect x="94" y="40" width="10" height="18" fill="#9a7324"/>
+            </svg>
+          </div>
+          <div class="ps-file-details">
+            <p class="ps-addr">14 Rietvlei Close, Durbanville</p>
+            <p class="ps-meta">Erf 4821 — Listed R2,450,000 — Ref. LST-0142</p>
+            <div class="ps-doc-tags">
+              <span class="ps-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg>Mandate</span>
+              <span class="ps-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg>Offer to Purchase</span>
+              <span class="ps-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg>FICA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ps-problem" aria-label="Common estate agency frustrations">
+    <h2>Sound familiar?</h2>
+    <div class="ps-pain-grid">
+      <div class="ps-pain">
+        <h3>Mandate paperwork everywhere</h3>
+        <p>The mandate's in one inbox, the FICA docs are on WhatsApp, and the offer to purchase is a PDF someone saved to their desktop.</p>
+        <p class="ps-fix">&#10003; Every document for a deal lives in one searchable file, not three places.</p>
+      </div>
+      <div class="ps-pain">
+        <h3>"Where are we on this?" calls</h3>
+        <p>Buyers and sellers phoning the office to ask what's happening, because the only update they've had was a call two weeks ago.</p>
+        <p class="ps-fix">&#10003; A live link lets them check status themselves, any time, from their phone.</p>
+      </div>
+      <div class="ps-pain">
+        <h3>Commission invoices lagging behind transfer</h3>
+        <p>The deal's done, but the fee note is still sitting as a quote somewhere, waiting to be turned into an actual invoice.</p>
+        <p class="ps-fix">&#10003; Accepted quote converts to invoice in one click — one document, not two drifting copies.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ps-workflow" aria-label="How Atelier works for a deal">
+    <div class="ps-workflow-header">
+      <h2>From listing to invoiced commission</h2>
+      <p>Designed to keep every deal's paperwork in one place and buyers/sellers out of the phone queue.</p>
+    </div>
+    <div class="ps-steps">
+      <div class="ps-step">
+        <span class="ps-step-num">1</span>
+        <h3>Open the file</h3>
+        <p>Create the deal with whatever custom fields your agency tracks — property address, erf number, listing price.</p>
+      </div>
+      <div class="ps-step">
+        <span class="ps-step-num">2</span>
+        <h3>Keep every document in one place</h3>
+        <p>Mandate, offer to purchase, FICA and title deed all live in the Documents Vault against that one deal.</p>
+      </div>
+      <div class="ps-step">
+        <span class="ps-step-num">3</span>
+        <h3>Share progress &amp; invoice</h3>
+        <p>Buyer or seller gets a live link to check status, and the commission converts to an invoice in one click once the deal closes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ps-brand-band">
+    <h2>Built for how property deals actually move</h2>
+    <p>Generic accounting software wasn't built around a mandate, an offer to purchase, or a buyer asking for an update at 8pm. Atelier was — one file per deal, a link your client can check themselves, and a fee that invoices itself once the deal closes.</p>
+  </section>
+
+  <section aria-label="Key features for estate agencies">
+    <div class="feature-grid">
+      <div class="feature-card">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"/><path d="M9 13h6M9 17h6M9 9h1"/></svg></span>
+        <h3>Documents Vault per deal</h3>
+        <p>Mandates, offers, FICA and title deeds all attached to the same deal — searchable, drag-and-drop, nothing to misplace.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"/><path d="M21 3l-9 9"/><path d="M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"/></svg></span>
+        <h3>Live buyer/seller portal</h3>
+        <p>Send a link by WhatsApp, SMS or email. They check status on their phone instead of calling the office.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l6 6L20 6"/></svg></span>
+        <h3>Quote to invoice, one click</h3>
+        <p>An accepted mandate fee or commission becomes the live invoice automatically — one authoritative document per deal.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="11" width="18" height="4" rx="1"/><rect x="3" y="18" width="10" height="3" rx="1"/></svg></span>
+        <h3>Custom fields, free &amp; unlimited</h3>
+        <p>Property address, erf number, listing reference — track whatever your agency needs, without waiting on us.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+        <h3>Automatic follow-up reminders</h3>
+        <p>Pending offers and outstanding fees get chased on a schedule you set, not whenever someone remembers to.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg></span>
+        <h3>Multi-branch, one account</h3>
+        <p>Every office gets its own mini dashboard; the principal sees across all of them from one login.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ps-plugins" aria-label="Optional plugins for estate agencies">
+    <h2>Need something specific to your agency?</h2>
+    <p class="lead">Atelier isn't one-size-fits-all. These plugins extend the core platform — and if you need something we don't have yet, we'll build it.</p>
+    <div class="ps-plugin-grid">
+      <div class="ps-plugin-card">
+        <span class="ps-plugin-badge">Plugin</span>
+        <h3>Online Bookings</h3>
+        <p>Buyers see open viewing slots from their quote and book one themselves, or your office books it for them.</p>
+      </div>
+      <div class="ps-plugin-card">
+        <span class="ps-plugin-badge">Plugin</span>
+        <h3>SMS Notifications</h3>
+        <p>Keep buyers and sellers updated by SMS alongside email and WhatsApp, for the clients who don't check their inbox.</p>
+      </div>
+    </div>
+    <p class="ps-plugin-cta">Don't see what you need? <a href="mailto:support@atelieros.co.za">Tell us what would help your agency</a> — we add plugins based on real requests, not a cookie-cutter roadmap.</p>
+  </section>
+
+  <section class="ps-final-cta">
+    <h2>See it on your next listing</h2>
+    <p class="lead">Set up takes minutes. No credit card needed to try it.</p>
+    <a class="cta" href="https://app.atelieros.co.za/">Get started free</a>
+  </section>
+</main>
+<footer>
+  <a href="/pricing/">Pricing</a>
+  <a href="/reviews/">Reviews</a>
+  <a href="/faq/">FAQ</a>
+  <a href="/help/">Help</a>
+  <a href="/resilience/">Resilience</a>
+  <a href="https://app.atelieros.co.za/terms">Terms</a>
+  <a href="https://app.atelieros.co.za/privacy">Privacy</a>
+  <span>support@atelieros.co.za</span>
+</footer>
+</body>
+</html>

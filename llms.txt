@@ -14,10 +14,16 @@ International Panel Shop, a Cape Town panel-beating and spray-painting business,
 
 Hermes is Atelier's self-hosted AI agent layer, currently in closed testing against a single real business and not yet available to tenants. It runs as its own isolated, dedicated instance per business (bring-your-own AI provider key) and operates under fixed rules published in advance: scoped to one business only, can propose tasks but never execute anything with real-world cost, can draft messages but never send them, and treats every financial decision as something a person must approve.
 
+Atelier also has pages built for specific trades and professions, each describing the real value for that line of work: panel-beating and auto body shops (vehicle damage diagrams, photo evidence), estate agencies and property practitioners (one file per deal, live buyer/seller portal), bookkeepers and accounting practices (a free practice account for bookkeepers who bring their small-business clients onto Atelier, or a paid plan to use it standalone), law firms and sole practitioners (matter files, fee notes, explicitly not trust-accounting software), and medical and allied-health practices (treatment estimates, bookings, explicitly not a patient-records or EMR system).
+
 - Pricing: https://atelieros.co.za/pricing/
 - Free plan: https://atelieros.co.za/free/
 - Reviews: https://atelieros.co.za/reviews/
 - Panel beaters: https://atelieros.co.za/panel-beaters/
+- Property sales / estate agencies: https://atelieros.co.za/property-sales/
+- Bookkeepers: https://atelieros.co.za/bookkeepers/
+- Law firms: https://atelieros.co.za/law-firms/
+- Medical practices: https://atelieros.co.za/medical-practices/
 - FAQ: https://atelieros.co.za/faq/
 - Help: https://atelieros.co.za/help/
 - Hermes (AI agent, closed testing): https://atelieros.co.za/hermes/
