@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bookkeeping Software for Small Businesses | Atelier</title>
+<meta name="description" content="Atelier keeps a real double-entry ledger running in the background of your quotes, invoices and expenses — upload a bank statement to reconcile against it, and get a profit statement without a separate bookkeeping tool." />
+<link rel="canonical" href="https://atelieros.co.za/bookkeeping-software/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Atelier — Bookkeeping Software for Small Businesses" />
+<meta property="og:description" content="A real ledger running behind your invoices and expenses, bank-statement reconciliation, and a profit statement — without a separate bookkeeping tool." />
+<meta property="og:url" content="https://atelieros.co.za/bookkeeping-software/" />
+<link rel="icon" type="image/png" href="/atelier-icon-v2.png" />
+<link rel="apple-touch-icon" href="/favicon-180.png" />
+<link rel="stylesheet" href="/style.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://atelieros.co.za/" },
+    { "@type": "ListItem", "position": 2, "name": "Bookkeeping Software", "item": "https://atelieros.co.za/bookkeeping-software/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Atelier bookkeeping software or just invoicing software?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both. Every invoice, payment and expense posts automatically to a proper double-entry chart of accounts in the background, so you get a running profit statement and accounts-receivable aging, not just a list of invoices."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I reconcile my bank statement?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Upload a bank statement and mark each line reconciled or unreconciled against your recorded payments and expenses, either yourself or through a bookkeeper you've linked to the account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to hire a bookkeeper to use it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It's built so a business owner can keep their own books day to day. If you later want a professional involved, you can link a bookkeeper with full access or invoices-only scope without handing over your login."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a free plan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, for one business, with no credit card required — quotes, invoices, expenses, the ledger and a customer portal are all included."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it handle payroll too?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There's a beta payroll engine that calculates monthly PAYE and UIF against editable SARS tax tables and emails payslips, alongside the existing manual pay-run option."
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --amber-900: #4a2e05;
+    --amber-800: #92530a;
+    --amber-100: #fbeed9;
+  }
+  .bs-hero { padding: 2.25rem 0 2.5rem; }
+  .bs-hero-copy { max-width: 740px; margin: 0 auto 2.25rem; text-align: center; }
+  .bs-eyebrow {
+    display: inline-flex; align-items: center; gap: 0.45rem;
+    background: #fbeed9; color: #4a2e05;
+    font-size: 0.8rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase;
+    padding: 0.35rem 0.85rem; border-radius: 999px; margin-bottom: 1.1rem;
+  }
+  .bs-eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #92530a; }
+  .bs-hero-copy h1 { font-size: clamp(2rem, 4.4vw, 3.15rem); line-height: 1.12; letter-spacing: -0.025em; margin: 0 0 1.1rem; }
+  .bs-hero-copy .lead { font-size: clamp(1.05rem, 1.6vw, 1.2rem); line-height: 1.6; color: var(--muted); max-width: 64ch; margin: 0 auto 1.65rem; }
+  .bs-hero-copy .cta-row { display: flex; justify-content: center; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+  .bs-trust-note { margin-top: 0.9rem; font-size: 0.85rem; color: var(--muted); }
+
+  .bs-stage-card {
+    max-width: 960px; margin: 0 auto; background: var(--panel, #ffffff);
+    border: 1px solid var(--line, #e2e6e3); border-radius: var(--radius, 16px);
+    box-shadow: var(--shadow, 0 16px 40px rgba(16, 36, 26, 0.08)); overflow: hidden;
+  }
+  .bs-stage-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+    padding: 0.85rem 1.25rem; background: #fdf8f1; border-bottom: 1px solid var(--line, #e2e6e3); font-size: 0.85rem;
+  }
+  .bs-stage-title { font-weight: 700; color: #4a2e05; }
+  .bs-stage-badge { background: #fbeed9; color: #4a2e05; font-weight: 600; font-size: 0.76rem; padding: 0.25rem 0.65rem; border-radius: 999px; }
+  .bs-diagram-media { background: #ffffff; padding: 1.5rem; }
+
+  .bs-ledger-row { display: flex; justify-content: space-between; align-items: center; padding: 0.6rem 0; border-bottom: 1px solid var(--line, #e2e6e3); font-size: 0.9rem; }
+  .bs-ledger-row:last-child { border-bottom: none; }
+  .bs-ledger-row .bs-acct { color: #4a2e05; font-weight: 600; }
+  .bs-ledger-row .bs-amt { font-variant-numeric: tabular-nums; }
+  .bs-ledger-row .bs-amt.is-credit { color: #166534; }
+  .bs-ledger-total { display: flex; justify-content: space-between; padding-top: 0.75rem; margin-top: 0.4rem; border-top: 2px solid #4a2e05; font-weight: 700; color: #4a2e05; }
+
+  .bs-scope-note {
+    max-width: 900px; margin: 2.75rem auto 0; padding: 1.25rem 1.5rem; border: 1px dashed var(--line);
+    border-radius: var(--radius, 12px); background: #fdf8f1;
+  }
+  .bs-scope-note h2 { margin: 0 0 0.5rem; font-size: 1.1rem; color: #4a2e05; }
+  .bs-scope-note p { margin: 0; font-size: 0.92rem; color: var(--muted); line-height: 1.6; }
+
+  .bs-problem { max-width: 900px; margin: 3rem auto 0; text-align: center; }
+  .bs-problem h2 { margin: 0 0 1.25rem; font-size: 1.5rem; }
+  .bs-pain-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; text-align: left; }
+  .bs-pain { padding: 1.25rem; border: 1px solid var(--line); border-radius: 10px; background: #fdf8f1; }
+  .bs-pain h3 { margin: 0 0 0.4rem; font-size: 1rem; color: #4a2e05; }
+  .bs-pain p { margin: 0 0 0.6rem; font-size: 0.92rem; color: var(--muted); line-height: 1.55; }
+  .bs-pain .bs-fix { margin: 0; font-size: 0.86rem; font-weight: 600; color: #92530a; line-height: 1.5; }
+
+  .bs-workflow { margin: 3rem 0; padding: 2rem; background: var(--panel, #ffffff); border: 1px solid var(--line, #e2e6e3); border-radius: var(--radius, 14px); box-shadow: var(--shadow); }
+  .bs-workflow-header { margin-bottom: 1.35rem; }
+  .bs-workflow-header h2 { margin: 0 0 0.3rem; font-size: 1.4rem; }
+  .bs-workflow-header p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+  .bs-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+  .bs-step { padding: 1.2rem; border-radius: 10px; background: #fdf8f1; border: 1px solid var(--line, #e2e6e3); }
+  .bs-step-num {
+    display: inline-flex; align-items: center; justify-content: center; width: 1.8rem; height: 1.8rem;
+    border-radius: 50%; background: #92530a; color: #ffffff; font-size: 0.84rem; font-weight: 700; margin-bottom: 0.7rem;
+  }
+  .bs-step h3 { margin: 0 0 0.35rem; font-size: 1.02rem; }
+  .bs-step p { margin: 0; font-size: 0.92rem; color: var(--muted); line-height: 1.55; }
+
+  .bs-brand-band { background: #4a2e05; color: #ffffff; border-radius: var(--radius, 14px); padding: 2.25rem 2rem; margin: 2.5rem 0 1.75rem; }
+  .bs-brand-band h2 { color: #ffffff; margin: 0 0 0.6rem; font-size: clamp(1.4rem, 2.6vw, 1.85rem); }
+  .bs-brand-band p { color: rgba(255, 255, 255, 0.86); margin: 0; max-width: 64ch; font-size: 1.02rem; line-height: 1.6; }
+  .bs-brand-band a.ghost-cta { margin-top: 1rem; display: inline-block; color: #fff; border-color: rgba(255,255,255,0.4); }
+
+  .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 1.25rem; }
+  .feature-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.5rem; display: flex; flex-direction: column; }
+  .feature-card .feature-icon { display: inline-flex; align-items: center; justify-content: center; width: 2.4rem; height: 2.4rem; border-radius: 10px; background: #fbeed9; color: #4a2e05; margin-bottom: 0.9rem; }
+  .feature-icon svg { width: 20px; height: 20px; }
+  .feature-card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+  .feature-card p { color: var(--muted); font-size: 0.93rem; line-height: 1.55; margin: 0; }
+
+  .bs-final-cta { text-align: center; margin-top: 2.75rem; padding: 2.5rem 1.5rem; background: #4a2e05; color: #ffffff; border-radius: var(--radius); box-shadow: var(--shadow); }
+  .bs-final-cta h2 { color: #ffffff; margin: 0 0 0.5rem; font-size: clamp(1.5rem, 2.8vw, 2rem); }
+  .bs-final-cta .lead { color: rgba(255, 255, 255, 0.85); margin: 0 auto 1.5rem; max-width: 46ch; }
+  .bs-final-cta .cta { background: #ffffff; color: #4a2e05; font-weight: 700; }
+  .bs-final-cta .cta:hover { background: #fbeed9; }
+
+  .bs-related { max-width: 900px; margin: 2rem auto 0; text-align: center; font-size: 0.9rem; color: var(--muted); }
+  .bs-related a { font-weight: 600; }
+
+  @media (max-width: 900px) { .feature-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 640px) {
+    .bs-hero { padding: 1.25rem 0 1.75rem; }
+    .bs-hero-copy { text-align: left; margin-bottom: 1.5rem; }
+    .bs-hero-copy .cta-row { flex-direction: column; align-items: stretch; }
+    .bs-hero-copy .cta-row a { width: 100%; text-align: center; justify-content: center; }
+    .bs-steps, .feature-grid, .bs-pain-grid { grid-template-columns: 1fr; }
+    .bs-workflow, .bs-brand-band, .bs-final-cta { padding: 1.5rem 1.2rem; }
+    .bs-stage-bar { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <span class="logo"><a href="/" style="color:inherit">Atelier</a></span>
+  <nav>
+    <a href="/pricing/">Pricing</a>
+    <a href="/reviews/">Reviews</a>
+    <a href="/faq/">FAQ</a>
+    <a href="https://app.atelieros.co.za/">Sign in</a>
+  </nav>
+</header>
+<main>
+  <p class="breadcrumb"><a href="/">Home</a> / Bookkeeping Software</p>
+
+  <section class="hero bs-hero">
+    <div class="bs-hero-copy">
+      <span class="bs-eyebrow">Bookkeeping software for small business</span>
+      <h1>Your books, kept automatically in the background.</h1>
+      <p class="lead">Every invoice, payment and expense posts straight to a real double-entry ledger — no separate bookkeeping tool, no month-end scramble to reconcile two systems against each other.</p>
+      <div class="cta-row">
+        <a class="cta" href="https://app.atelieros.co.za/">Get started free</a>
+        <a class="ghost-cta" href="/pricing/">See pricing</a>
+      </div>
+      <p class="bs-trust-note">Free for one business, no credit card needed. Built in South Africa.</p>
+    </div>
+
+    <div class="bs-stage-card" aria-label="Automatic ledger posting preview">
+      <div class="bs-stage-bar">
+        <span class="bs-stage-title">Invoice #INV-0142 paid — R4,600.00</span>
+        <span class="bs-stage-badge">Posted automatically</span>
+      </div>
+      <div class="bs-diagram-media">
+        <div class="bs-ledger-row"><span class="bs-acct">Bank</span><span class="bs-amt">R4,600.00</span></div>
+        <div class="bs-ledger-row"><span class="bs-acct">Accounts Receivable</span><span class="bs-amt is-credit">(R4,600.00)</span></div>
+        <div class="bs-ledger-total"><span>Net effect</span><span>Ledger balanced</span></div>
+      </div>
+    </div>
+
+    <div class="bs-scope-note">
+      <h2>What Atelier is — and isn't</h2>
+      <p>Atelier keeps a real chart of accounts and double-entry ledger running behind your everyday quotes, invoices and expenses, plus bank-statement reconciliation. It isn't tax-filing software and doesn't submit anything to SARS on its own — think of it as the books themselves, not the filing.</p>
+    </div>
+  </section>
+
+  <section class="bs-problem" aria-label="Common small-business bookkeeping frustrations">
+    <h2>Sound familiar?</h2>
+    <div class="bs-pain-grid">
+      <div class="bs-pain">
+        <h3>Invoices in one app, books in another</h3>
+        <p>You invoice from one tool, then re-type everything into a spreadsheet or separate accounting package to keep the books straight.</p>
+        <p class="bs-fix">&#10003; One system — every invoice, payment and expense posts to the ledger the moment it happens.</p>
+      </div>
+      <div class="bs-pain">
+        <h3>No idea if you're actually profitable</h3>
+        <p>Revenue looks fine on paper, but nobody's pulled a real profit statement in months.</p>
+        <p class="bs-fix">&#10003; A live profit statement and AR aging report, always current.</p>
+      </div>
+      <div class="bs-pain">
+        <h3>Bank statement reconciliation left for "later"</h3>
+        <p>The bank statement sits in a folder while payments and expenses pile up unreconciled.</p>
+        <p class="bs-fix">&#10003; Upload the statement and tick off each line against what's already recorded.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bs-workflow" aria-label="How Atelier keeps your books">
+    <div class="bs-workflow-header">
+      <h2>From a quote to a reconciled month-end</h2>
+      <p>Designed so the books stay current without a separate bookkeeping session.</p>
+    </div>
+    <div class="bs-steps">
+      <div class="bs-step">
+        <span class="bs-step-num">1</span>
+        <h3>Quote, invoice, record an expense</h3>
+        <p>The everyday work you'd do anyway — each one posts to the ledger automatically, with no extra data entry.</p>
+      </div>
+      <div class="bs-step">
+        <span class="bs-step-num">2</span>
+        <h3>Upload your bank statement</h3>
+        <p>Reconcile each line against what's already recorded, yourself or through a bookkeeper you've linked to the account.</p>
+      </div>
+      <div class="bs-step">
+        <span class="bs-step-num">3</span>
+        <h3>Pull a profit statement, any time</h3>
+        <p>No month-end scramble — the numbers are current because every transaction already posted when it happened.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bs-brand-band">
+    <h2>Invoicing software that happens to be real bookkeeping</h2>
+    <p>Most invoicing tools stop at the invoice. Atelier posts every invoice, payment and expense to a proper chart of accounts behind the scenes, so the same system that sends your quotes also gives you a ledger you — or an accountant you link in — can actually trust.</p>
+    <a class="ghost-cta" href="/accountants/">Bringing in a professional? See multi-client access</a>
+  </section>
+
+  <section aria-label="Key bookkeeping features">
+    <div class="feature-grid">
+      <div class="feature-card">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l3-3 3 3 5-6"/></svg></span>
+        <h3>Automatic double-entry posting</h3>
+        <p>Invoices, payments and expenses post to the chart of accounts the moment they happen — no manual journal entries.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg></span>
+        <h3>Bank statement reconciliation</h3>
+        <p>Upload a statement and mark lines reconciled against recorded payments and expenses.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg></span>
+        <h3>Profit statement &amp; AR aging</h3>
+        <p>Pull a current profit statement or see exactly who owes what and for how long, without waiting on anyone.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"/><path d="M12 11l4 4m0-4l-4 4"/></svg></span>
+        <h3>Payroll with PAYE &amp; UIF (beta)</h3>
+        <p>Calculated monthly payslips against editable SARS tax tables, or a manual pay run if you'd rather enter amounts yourself.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"/><path d="M21 3l-9 9"/><path d="M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"/></svg></span>
+        <h3>Link in an accountant, scoped</h3>
+        <p>Full access or invoices-only — bring in a professional without handing over your login.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l6 6L20 6"/></svg></span>
+        <h3>Free for one business</h3>
+        <p>Quotes, invoices, expenses, the ledger and a customer portal — no credit card required to start.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bs-final-cta">
+    <h2>Stop re-typing your books into a second system</h2>
+    <p class="lead">Set up takes minutes. No credit card needed to try it.</p>
+    <a class="cta" href="https://app.atelieros.co.za/">Get started free</a>
+  </section>
+
+  <p class="bs-related">Running a practice with several clients instead of one business? See <a href="/accountants/">accounting software for firms</a> or how the <a href="/bookkeepers/">free practice account</a> works.</p>
+</main>
+<footer>
+  <a href="/pricing/">Pricing</a>
+  <a href="/reviews/">Reviews</a>
+  <a href="/faq/">FAQ</a>
+  <a href="/help/">Help</a>
+  <a href="/resilience/">Resilience</a>
+  <a href="https://app.atelieros.co.za/terms">Terms</a>
+  <a href="https://app.atelieros.co.za/privacy">Privacy</a>
+  <span>support@atelieros.co.za</span>
+</footer>
+</body>
+</html>
