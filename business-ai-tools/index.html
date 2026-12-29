@@ -4,11 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Business AI Tools: Art, the AI Task Tracker &amp; Hermes | Atelier</title>
-<meta name="description" content="Atelier's AI is built into the work, not bolted on: Art answers questions about your own business for free, the AI Task Tracker drafts follow-ups on declined quotes with your own connected provider, and Hermes (closed testing) is a scoped AI agent for one business at a time." />
+<meta name="description" content="Atelier's AI actually knows your business: Art answers questions about your own numbers instantly, the AI Task Tracker drafts win-back messages on declined quotes, and Hermes can research the web for real business insight when you ask it to — under fixed rules that keep it from ever acting on its own." />
 <link rel="canonical" href="https://atelieros.co.za/business-ai-tools/" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Business AI Tools, Built Into Atelier" />
-<meta property="og:description" content="Art answers questions about your business for free, the AI Task Tracker drafts follow-ups, and Hermes is a scoped AI agent — all inside the same app you already invoice from." />
+<meta property="og:description" content="Art answers questions about your own numbers instantly. The AI Task Tracker drafts win-back messages. Hermes can research the web for real business insight when asked — all under fixed rules." />
 <meta property="og:url" content="https://atelieros.co.za/business-ai-tools/" />
 <link rel="icon" type="image/png" href="/atelier-icon-v2.png" />
 <link rel="apple-touch-icon" href="/favicon-180.png" />
@@ -33,7 +33,7 @@
       "name": "What is Art?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Art is Atelier's in-app assistant. On the free plan it answers from simple keyword matching, no AI model involved. On a paid plan it uses Atelier's own AI key (not anything you supply) with a monthly cap, and can look up a few things like overdue invoices or this month's revenue — but it can't browse the web, reach outside your business's own data, or take any action for you."
+        "text": "Art is Atelier's in-app assistant. It knows your business's own numbers and answers instantly — overdue invoices, this month's revenue, customer counts. On a paid plan it runs on real AI with a monthly cap; on the free plan it answers from fast keyword matching, no AI model needed."
       }
     },
     {
@@ -41,7 +41,15 @@
       "name": "What is the AI Task Tracker?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A running list of follow-ups — calls, messages, meetings — linked back to the customer or quote they're about. On a declined quote, a Follow Up button can draft a personalized win-back message using your own connected AI provider, ready to send or edit."
+        "text": "A running list of follow-ups linked straight to the customer or quote they're about. On a declined quote, one button drafts a personalized win-back message using your own connected AI provider, ready to send or edit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Hermes look things up on the web?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. When you ask it for business insight — pricing, market context, a competitor, a regulation change — Hermes can research the web to bring back real, current information. It's still scoped to one business and never acts, pays, or sends anything on its own; it brings back what it found and, where it touches your business, proposes a task for you to approve."
       }
     },
     {
@@ -49,15 +57,7 @@
       "name": "Do I need my own AI subscription to use these?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No for Art and basic use — Art works for free with no AI model at all. The AI Task Tracker's follow-up drafting needs you to connect your own AI provider (Claude, OpenAI, Gemini or Grok) under Settings, which Atelier doesn't supply or charge extra for beyond your own provider's cost."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is Hermes?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Hermes is a self-hosted AI agent, currently in closed testing, scoped to one business at a time. It never executes anything with real-world cost on its own — it raises tasks for a human to approve rather than acting unsupervised."
+        "text": "No for Art — it runs on Atelier's own account by default. The AI Task Tracker's drafting and Hermes both use a provider you connect yourself (Claude, OpenAI, Gemini or Grok), so you control which model and at what cost."
       }
     },
     {
@@ -65,7 +65,7 @@
       "name": "Is my business data used to train anything?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No AI feature here reaches outside your own business's data, and nothing is sent to an AI provider until you've connected one yourself for the features that need it."
+        "text": "No. Every tool here stays scoped to your own business's data, and nothing is sent to an AI provider until you've connected one yourself for the features that need it."
       }
     }
   ]
@@ -78,7 +78,7 @@
     --violet-100: #ece5f7;
   }
   .ai-hero { padding: 2.25rem 0 2.5rem; }
-  .ai-hero-copy { max-width: 740px; margin: 0 auto 2.25rem; text-align: center; }
+  .ai-hero-copy { max-width: 560px; }
   .ai-eyebrow {
     display: inline-flex; align-items: center; gap: 0.45rem;
     background: #ece5f7; color: #2e1a4d;
@@ -86,10 +86,32 @@
     padding: 0.35rem 0.85rem; border-radius: 999px; margin-bottom: 1.1rem;
   }
   .ai-eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #4c2d85; }
-  .ai-hero-copy h1 { font-size: clamp(2rem, 4.4vw, 3.15rem); line-height: 1.12; letter-spacing: -0.025em; margin: 0 0 1.1rem; }
-  .ai-hero-copy .lead { font-size: clamp(1.05rem, 1.6vw, 1.2rem); line-height: 1.6; color: var(--muted); max-width: 64ch; margin: 0 auto 1.65rem; }
-  .ai-hero-copy .cta-row { display: flex; justify-content: center; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+  .ai-hero-copy h1 { font-size: clamp(2rem, 4.2vw, 2.9rem); line-height: 1.12; letter-spacing: -0.025em; margin: 0 0 1.1rem; }
+  .ai-hero-copy .lead { font-size: clamp(1.02rem, 1.5vw, 1.15rem); line-height: 1.6; color: var(--muted); max-width: 54ch; margin: 0 0 1.5rem; }
   .ai-trust-note { margin-top: 0.9rem; font-size: 0.85rem; color: var(--muted); }
+
+  .ai-stage-card {
+    background: var(--panel, #ffffff); border: 1px solid var(--line, #e2e6e3); border-radius: var(--radius, 16px);
+    box-shadow: var(--shadow, 0 16px 40px rgba(16, 36, 26, 0.08)); overflow: hidden;
+  }
+  .ai-stage-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+    padding: 0.8rem 1.1rem; background: #f8f6fb; border-bottom: 1px solid var(--line, #e2e6e3); font-size: 0.82rem;
+  }
+  .ai-stage-title { font-weight: 700; color: #2e1a4d; }
+  .ai-stage-badge { background: #ece5f7; color: #2e1a4d; font-weight: 600; font-size: 0.72rem; padding: 0.22rem 0.6rem; border-radius: 999px; }
+  .ai-chat { padding: 1.25rem 1.1rem 0.5rem; }
+  .ai-bubble { max-width: 82%; padding: 0.65rem 0.9rem; border-radius: 12px; font-size: 0.88rem; line-height: 1.45; margin-bottom: 0.7rem; }
+  .ai-bubble.is-user { background: #f0eef5; color: #2e1a4d; margin-left: auto; border-bottom-right-radius: 4px; }
+  .ai-bubble.is-art { background: #2e1a4d; color: #ffffff; border-bottom-left-radius: 4px; }
+  .ai-bubble.is-art strong { font-weight: 700; }
+  .ai-task-card { margin: 0.9rem 1.1rem 1.1rem; padding: 0.9rem 1rem; border: 1px solid var(--line, #e2e6e3); border-radius: 10px; background: #fbfafd; }
+  .ai-task-tags { display: flex; gap: 0.4rem; margin-bottom: 0.5rem; flex-wrap: wrap; }
+  .ai-task-tag { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; padding: 0.18rem 0.5rem; border-radius: 999px; background: #ece5f7; color: #2e1a4d; }
+  .ai-task-tag.is-web { background: #e3f1f0; color: #0b3b3a; }
+  .ai-task-card p { margin: 0 0 0.4rem; font-size: 0.86rem; color: var(--ink); line-height: 1.5; }
+  .ai-task-card p:last-child { margin-bottom: 0; }
+  .ai-task-status { font-size: 0.78rem; font-weight: 600; color: #92530a; }
 
   .ai-tool-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin: 2.5rem 0; }
   .ai-tool-card { background: var(--panel, #ffffff); border: 1px solid var(--line, #e2e6e3); border-radius: var(--radius, 14px); box-shadow: var(--shadow); padding: 1.75rem; display: flex; flex-direction: column; }
@@ -100,14 +122,8 @@
   .ai-tool-card h2 { margin: 0 0 0.5rem; font-size: 1.2rem; color: #2e1a4d; }
   .ai-tool-card p { margin: 0 0 0.6rem; font-size: 0.93rem; color: var(--muted); line-height: 1.55; }
   .ai-tool-card p:last-child { margin-bottom: 0; }
-  .ai-tool-card .ai-limits { font-size: 0.84rem; color: #4c2d85; font-weight: 600; }
-
-  .ai-scope-note {
-    max-width: 900px; margin: 0 auto 2.75rem; padding: 1.25rem 1.5rem; border: 1px dashed var(--line);
-    border-radius: var(--radius, 12px); background: #f8f6fb;
-  }
-  .ai-scope-note h2 { margin: 0 0 0.5rem; font-size: 1.1rem; color: #2e1a4d; }
-  .ai-scope-note p { margin: 0; font-size: 0.92rem; color: var(--muted); line-height: 1.6; }
+  .ai-tool-card .ai-power { font-size: 0.9rem; color: var(--ink); font-weight: 600; }
+  .ai-tool-card .ai-guardrail { font-size: 0.84rem; color: #4c2d85; font-weight: 600; }
 
   .ai-problem { max-width: 900px; margin: 3rem auto 0; text-align: center; }
   .ai-problem h2 { margin: 0 0 1.25rem; font-size: 1.5rem; }
@@ -120,7 +136,10 @@
   .ai-brand-band { background: #2e1a4d; color: #ffffff; border-radius: var(--radius, 14px); padding: 2.25rem 2rem; margin: 2.5rem 0 1.75rem; }
   .ai-brand-band h2 { color: #ffffff; margin: 0 0 0.6rem; font-size: clamp(1.4rem, 2.6vw, 1.85rem); }
   .ai-brand-band p { color: rgba(255, 255, 255, 0.86); margin: 0; max-width: 64ch; font-size: 1.02rem; line-height: 1.6; }
-  .ai-brand-band a.ghost-cta { margin-top: 1rem; display: inline-block; color: #fff; border-color: rgba(255,255,255,0.4); }
+  .ai-brand-band a.ghost-cta {
+    margin-top: 1.25rem; display: inline-block; background: transparent; color: #ffffff; border: 1px solid rgba(255,255,255,0.5);
+  }
+  .ai-brand-band a.ghost-cta:hover { border-color: #ffffff; background: rgba(255,255,255,0.1); }
 
   .ai-final-cta { text-align: center; margin-top: 2.75rem; padding: 2.5rem 1.5rem; background: #2e1a4d; color: #ffffff; border-radius: var(--radius); box-shadow: var(--shadow); }
   .ai-final-cta h2 { color: #ffffff; margin: 0 0 0.5rem; font-size: clamp(1.5rem, 2.8vw, 2rem); }
@@ -129,13 +148,14 @@
   .ai-final-cta .cta:hover { background: #ece5f7; }
 
   @media (max-width: 900px) { .ai-tool-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 860px) { .ai-hero-copy { max-width: none; } }
   @media (max-width: 640px) {
     .ai-hero { padding: 1.25rem 0 1.75rem; }
-    .ai-hero-copy { text-align: left; margin-bottom: 1.5rem; }
     .ai-hero-copy .cta-row { flex-direction: column; align-items: stretch; }
     .ai-hero-copy .cta-row a { width: 100%; text-align: center; justify-content: center; }
     .ai-pain-grid { grid-template-columns: 1fr; }
     .ai-brand-band, .ai-final-cta { padding: 1.5rem 1.2rem; }
+    .ai-bubble { max-width: 94%; }
   }
 </style>
 </head>
@@ -154,72 +174,86 @@
 
   <section class="hero ai-hero">
     <div class="ai-hero-copy">
-      <span class="ai-eyebrow">AI built into the work, not bolted on</span>
-      <h1>Three AI tools, each scoped to exactly what it's for.</h1>
-      <p class="lead">Art answers questions about your own business for free. The AI Task Tracker drafts win-back follow-ups with a provider you connect yourself. Hermes is a scoped agent that raises tasks instead of acting on its own. None of them reach past your own business's data.</p>
+      <span class="ai-eyebrow">AI that actually knows your business</span>
+      <h1>Ask it anything. Get a real answer, not a chatbot shrug.</h1>
+      <p class="lead">Art knows your numbers and answers instantly. The AI Task Tracker chases a lost quote before you even think to. Hermes can go out and research the web for real business insight the moment you ask it to. Three tools, built to actually perform — with fixed rules that keep every one of them answering to you.</p>
       <div class="cta-row">
         <a class="cta" href="https://app.atelieros.co.za/">Get started free</a>
-        <a class="ghost-cta" href="/hermes/">Read the Hermes rules</a>
+        <a class="ghost-cta" href="/hermes/">See Hermes in detail</a>
       </div>
-      <p class="ai-trust-note">Built in South Africa. No AI runs on your account until you use a feature that needs it.</p>
+      <p class="ai-trust-note">Built in South Africa. Live today: Art and the AI Task Tracker. Hermes: closed testing.</p>
+    </div>
+
+    <div class="ai-stage-card" aria-label="Art and Hermes answering real business questions">
+      <div class="ai-stage-bar">
+        <span class="ai-stage-title">Art — in-app assistant</span>
+        <span class="ai-stage-badge">Instant</span>
+      </div>
+      <div class="ai-chat">
+        <div class="ai-bubble is-user">What's overdue this month?</div>
+        <div class="ai-bubble is-art"><strong>R18,400</strong> across 4 customers — oldest is Thabo's Hardware at 34 days. Want me to flag it for a follow-up?</div>
+      </div>
+      <div class="ai-task-card" aria-label="Hermes researching a pricing question">
+        <div class="ai-task-tags">
+          <span class="ai-task-tag is-web">Researched the web</span>
+          <span class="ai-task-tag">Evidence tagged</span>
+        </div>
+        <p><strong>Hermes:</strong> Checked current market rates for panel-beating callouts in your area — three competitors list R650&ndash;R890. Your quote to Riverstone Logistics is priced under that range.</p>
+        <p class="ai-task-status">Proposed task — waiting on your approval to act</p>
+      </div>
     </div>
   </section>
 
   <section aria-label="The three AI tools">
     <div class="ai-tool-grid">
       <div class="ai-tool-card">
-        <span class="ai-tool-badge free">Free to use</span>
+        <span class="ai-tool-badge free">Free, right now</span>
         <h2>Art</h2>
-        <p>Atelier's in-app assistant. On the free plan, Art answers from keyword matching — no AI model running at all.</p>
-        <p>On a paid plan, Art uses Atelier's own AI key (not anything you supply), with a monthly cap, and can look up things like overdue invoices or this month's revenue.</p>
-        <p class="ai-limits">Can't browse the web. Can't reach data outside your business. Can't take any action — only answer.</p>
+        <p class="ai-power">Knows your business's own numbers and answers instantly — overdue invoices, this month's revenue, customer counts.</p>
+        <p>Runs on real AI on a paid plan, with a monthly cap; on the free plan it answers from fast keyword matching, no AI model needed at all.</p>
+        <p class="ai-guardrail">Stays inside your business's own data on purpose — it answers, it never acts for you.</p>
       </div>
       <div class="ai-tool-card">
         <span class="ai-tool-badge byok">Bring your own provider</span>
         <h2>AI Task Tracker</h2>
-        <p>A running follow-up list linked to customers and quotes. On a declined quote, one button drafts a personalized win-back message.</p>
-        <p>Drafting uses whichever AI provider you've connected yourself — Claude, OpenAI, Gemini or Grok — under Settings &gt; AI Assistant.</p>
-        <p class="ai-limits">No AI runs until you connect a provider. Your key is stored in its own isolated secret, removable any time.</p>
+        <p class="ai-power">Chases a declined quote the moment it's lost — one button drafts a personalized win-back message, ready to send.</p>
+        <p>Runs on whichever AI provider you connect yourself — Claude, OpenAI, Gemini or Grok — under Settings &gt; AI Assistant.</p>
+        <p class="ai-guardrail">Drafts the message. You decide whether it goes out.</p>
       </div>
       <div class="ai-tool-card">
         <span class="ai-tool-badge beta">Closed testing</span>
         <h2>Hermes</h2>
-        <p>A self-hosted AI agent, scoped to one business at a time, currently in closed testing.</p>
-        <p>It never executes anything with real-world cost on its own — it raises tasks for a human to approve rather than acting unsupervised.</p>
-        <p class="ai-limits"><a href="/hermes/">Read the full rules it runs under &rarr;</a></p>
+        <p class="ai-power">Reasons across your whole business, and can research the web for real insight — pricing, competitors, regulation changes — the moment you ask.</p>
+        <p>A self-hosted agent, scoped to one business at a time, built on open-source hermes-agent infrastructure.</p>
+        <p class="ai-guardrail"><a href="/hermes/">Proposes tasks for you to approve — it never acts on its own &rarr;</a></p>
       </div>
     </div>
   </section>
 
-  <div class="ai-scope-note">
-    <h2>What "AI tools" means here — and what it doesn't</h2>
-    <p>Every AI feature in Atelier is scoped to your own business's data, and none of them act unsupervised on anything with real-world cost. This isn't a general-purpose chatbot or an AI that browses the web on your behalf — it's a handful of narrow tools doing specific jobs (answering, drafting, flagging) inside the app you already run quotes and invoices from.</p>
-  </div>
-
-  <section class="ai-problem" aria-label="Common small-business AI frustrations">
-    <h2>Sound familiar?</h2>
+  <section class="ai-problem" aria-label="What business owners actually want from AI">
+    <h2>What you actually want AI to do</h2>
     <div class="ai-pain-grid">
       <div class="ai-pain">
-        <h3>Another subscription just to "add AI"</h3>
-        <p>A separate AI tool, a separate login, a separate monthly fee — on top of the software you already use to run the business.</p>
-        <p class="ai-fix">&#10003; Art works for free, inside the app you already have open.</p>
+        <h3>An answer, not a search box</h3>
+        <p>Most "AI assistants" bounce you back to a generic chatbot that doesn't know your numbers.</p>
+        <p class="ai-fix">&#10003; Art already knows your invoices, revenue and customers — it just answers.</p>
       </div>
       <div class="ai-pain">
-        <h3>Not sure what the AI can actually see</h3>
-        <p>You don't know whether an AI feature can reach your whole business's data, or just answer the question you asked.</p>
-        <p class="ai-fix">&#10003; Every tool here is scoped to your own business, with the limits stated plainly on this page.</p>
+        <h3>Real research, not guesses</h3>
+        <p>You want current pricing or market context, not an AI making something up to sound helpful.</p>
+        <p class="ai-fix">&#10003; Hermes goes and researches the web for current information when you ask, and says so.</p>
       </div>
       <div class="ai-pain">
-        <h3>Nobody's chasing declined quotes</h3>
-        <p>A quote gets declined and that's the end of it — no follow-up, no second attempt.</p>
-        <p class="ai-fix">&#10003; The AI Task Tracker can draft a personalized win-back message in one click.</p>
+        <h3>Power without losing control</h3>
+        <p>You want AI doing real work, without it quietly sending a message or spending money you didn't approve.</p>
+        <p class="ai-fix">&#10003; Every action still comes back to you first — drafted or proposed, never fired off alone.</p>
       </div>
     </div>
   </section>
 
   <section class="ai-brand-band">
-    <h2>Scoped on purpose, not as an afterthought</h2>
-    <p>Art can't browse the web or act on your account. The AI Task Tracker only drafts messages — you still send them. Hermes raises tasks rather than executing anything with real cost. None of this is a missing feature; it's the design, so an AI tool never does more than you asked it to.</p>
+    <h2>Capable, and answerable to you — both, not a trade-off</h2>
+    <p>Hermes can go research the web for a real competitor price or a regulation change and bring it straight back as business insight. What it can't do is spend your money, send your message, or change your account without you saying so first. That's not a missing feature — it's what makes real capability safe to turn on.</p>
     <a class="ghost-cta" href="https://app.atelieros.co.za/">Try Art for free</a>
   </section>
 

@@ -142,7 +142,8 @@
   .bs-brand-band { background: #4a2e05; color: #ffffff; border-radius: var(--radius, 14px); padding: 2.25rem 2rem; margin: 2.5rem 0 1.75rem; }
   .bs-brand-band h2 { color: #ffffff; margin: 0 0 0.6rem; font-size: clamp(1.4rem, 2.6vw, 1.85rem); }
   .bs-brand-band p { color: rgba(255, 255, 255, 0.86); margin: 0; max-width: 64ch; font-size: 1.02rem; line-height: 1.6; }
-  .bs-brand-band a.ghost-cta { margin-top: 1rem; display: inline-block; color: #fff; border-color: rgba(255,255,255,0.4); }
+  .bs-brand-band a.ghost-cta { margin-top: 1rem; display: inline-block; background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.5); }
+  .bs-brand-band a.ghost-cta:hover { border-color: #fff; background: rgba(255,255,255,0.1); }
 
   .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 1.25rem; }
   .feature-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.5rem; display: flex; flex-direction: column; }
