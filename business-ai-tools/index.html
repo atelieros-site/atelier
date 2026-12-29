@@ -4,11 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Business AI Tools: Art, the AI Task Tracker &amp; Hermes | Atelier</title>
-<meta name="description" content="Atelier's AI actually knows your business: Art answers questions about your own numbers instantly, the AI Task Tracker drafts win-back messages on declined quotes, and Hermes can research the web for real business insight when you ask it to — under fixed rules that keep it from ever acting on its own." />
+<meta name="description" content="Atelier's AI actually knows your business: Art answers questions about your own numbers instantly, the AI Task Tracker drafts win-back messages on declined quotes, and Hermes researches the web, drafts and sends messages, and creates its own follow-ups — learning your business as it goes, with you always holding the keys." />
 <link rel="canonical" href="https://atelieros.co.za/business-ai-tools/" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Business AI Tools, Built Into Atelier" />
-<meta property="og:description" content="Art answers questions about your own numbers instantly. The AI Task Tracker drafts win-back messages. Hermes can research the web for real business insight when asked — all under fixed rules." />
+<meta property="og:description" content="Art answers questions about your own numbers instantly. The AI Task Tracker drafts win-back messages. Hermes researches the web, drafts messages and raises its own follow-ups — a dedicated agent that learns your business over time." />
 <meta property="og:url" content="https://atelieros.co.za/business-ai-tools/" />
 <link rel="icon" type="image/png" href="/atelier-icon-v2.png" />
 <link rel="apple-touch-icon" href="/favicon-180.png" />
@@ -49,7 +49,15 @@
       "name": "Can Hermes look things up on the web?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. When you ask it for business insight — pricing, market context, a competitor, a regulation change — Hermes can research the web to bring back real, current information. It's still scoped to one business and never acts, pays, or sends anything on its own; it brings back what it found and, where it touches your business, proposes a task for you to approve."
+        "text": "Yes. When you ask it for business insight — pricing, market context, a competitor, a regulation change — Hermes researches the web and brings back real, current information, tagged with where it found it. It can act on what it finds too: drafting a message, raising a follow-up on its own judgment, or flagging something in your numbers. Sending a message, spending money, or changing anything on your account always waits on your approval first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Hermes remember my business, or start fresh each time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It remembers. Hermes runs as a dedicated agent for your business alone — its memory, access and history never mix with another account — so it builds a real working understanding of your customers, numbers and patterns the longer it runs, rather than starting from zero in every conversation."
       }
     },
     {
@@ -176,7 +184,7 @@
     <div class="ai-hero-copy">
       <span class="ai-eyebrow">AI that actually knows your business</span>
       <h1>Ask it anything. Get a real answer, not a chatbot shrug.</h1>
-      <p class="lead">Art knows your numbers and answers instantly. The AI Task Tracker chases a lost quote before you even think to. Hermes can go out and research the web for real business insight the moment you ask it to. Three tools, built to actually perform — with fixed rules that keep every one of them answering to you.</p>
+      <p class="lead">Art knows your numbers and answers instantly. The AI Task Tracker chases a lost quote before you even think to. Hermes goes further still — it researches the web, drafts your messages, and raises its own follow-ups the moment it spots something worth your attention, getting sharper on your business the longer it runs. Three tools, built to actually perform — and you hold the keys to all three.</p>
       <div class="cta-row">
         <a class="cta" href="https://app.atelieros.co.za/">Get started free</a>
         <a class="ghost-cta" href="/hermes/">See Hermes in detail</a>
@@ -193,13 +201,13 @@
         <div class="ai-bubble is-user">What's overdue this month?</div>
         <div class="ai-bubble is-art"><strong>R18,400</strong> across 4 customers — oldest is Thabo's Hardware at 34 days. Want me to flag it for a follow-up?</div>
       </div>
-      <div class="ai-task-card" aria-label="Hermes researching a pricing question">
+      <div class="ai-task-card" aria-label="Hermes researching a pricing question and acting on it">
         <div class="ai-task-tags">
           <span class="ai-task-tag is-web">Researched the web</span>
-          <span class="ai-task-tag">Evidence tagged</span>
+          <span class="ai-task-tag">Follow-up raised</span>
         </div>
-        <p><strong>Hermes:</strong> Checked current market rates for panel-beating callouts in your area — three competitors list R650&ndash;R890. Your quote to Riverstone Logistics is priced under that range.</p>
-        <p class="ai-task-status">Proposed task — waiting on your approval to act</p>
+        <p><strong>Hermes:</strong> Checked current market rates for panel-beating callouts in your area — three competitors list R650&ndash;R890. Your quote to Riverstone Logistics is priced under that range, and it's been open 9 days with no reply.</p>
+        <p class="ai-task-status">Raised a follow-up on its own judgment &middot; message drafted, ready to send</p>
       </div>
     </div>
   </section>
@@ -223,9 +231,9 @@
       <div class="ai-tool-card">
         <span class="ai-tool-badge beta">Closed testing</span>
         <h2>Hermes</h2>
-        <p class="ai-power">Reasons across your whole business, and can research the web for real insight — pricing, competitors, regulation changes — the moment you ask.</p>
-        <p>A self-hosted agent, scoped to one business at a time, built on open-source hermes-agent infrastructure.</p>
-        <p class="ai-guardrail"><a href="/hermes/">Proposes tasks for you to approve — it never acts on its own &rarr;</a></p>
+        <p class="ai-power">Reasons across your whole business, researches the web for real insight, drafts your messages, and raises its own follow-ups the moment it judges one's needed.</p>
+        <p>A dedicated agent built for your business alone — its memory, access and history never touch another account, and it only gets sharper on your numbers, your customers and your market the longer it runs.</p>
+        <p class="ai-guardrail"><a href="/hermes/">Sending, spending and account changes always wait on your yes &rarr;</a></p>
       </div>
     </div>
   </section>
@@ -239,21 +247,21 @@
         <p class="ai-fix">&#10003; Art already knows your invoices, revenue and customers — it just answers.</p>
       </div>
       <div class="ai-pain">
-        <h3>Real research, not guesses</h3>
-        <p>You want current pricing or market context, not an AI making something up to sound helpful.</p>
-        <p class="ai-fix">&#10003; Hermes goes and researches the web for current information when you ask, and says so.</p>
+        <h3>Automation that actually acts</h3>
+        <p>You don't want to babysit an AI that only ever suggests things and waits. You want it to go and do the legwork.</p>
+        <p class="ai-fix">&#10003; Hermes researches the web and raises its own follow-ups the moment it spots one worth raising — no prompting required.</p>
       </div>
       <div class="ai-pain">
-        <h3>Power without losing control</h3>
-        <p>You want AI doing real work, without it quietly sending a message or spending money you didn't approve.</p>
-        <p class="ai-fix">&#10003; Every action still comes back to you first — drafted or proposed, never fired off alone.</p>
+        <h3>An AI that gets to know your business</h3>
+        <p>Most AI tools start from zero every conversation — no memory of your business, your customers or what matters to you.</p>
+        <p class="ai-fix">&#10003; Hermes runs as your own dedicated agent, with memory that's yours alone and sharpens the longer it works for you.</p>
       </div>
     </div>
   </section>
 
   <section class="ai-brand-band">
-    <h2>Capable, and answerable to you — both, not a trade-off</h2>
-    <p>Hermes can go research the web for a real competitor price or a regulation change and bring it straight back as business insight. What it can't do is spend your money, send your message, or change your account without you saying so first. That's not a missing feature — it's what makes real capability safe to turn on.</p>
+    <h2>This is what AI is for</h2>
+    <p>Hermes researches the web, drafts your messages, and raises its own follow-ups on its own judgment — a dedicated agent that learns your business the longer it runs, not a chatbot you have to spoon-feed context every time. The full rundown of exactly what it can do, and the keys you keep, is right there when you switch it on.</p>
     <a class="ghost-cta" href="https://app.atelieros.co.za/">Try Art for free</a>
   </section>
 
