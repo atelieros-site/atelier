@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Atelier Help — How It Works, Quotes & Invoices, Payroll, Bookkeepers, Plugins</title>
-<meta name="description" content="How Atelier works: quotes and invoices, payroll with PAYE/UIF, bookkeeper access levels and the free practice account, the dashboard and overview, reports, and the plugin ecosystem — a quick reference for getting the most out of your workspace." />
+<meta name="description" content="How Atelier works: quotes and invoices, payroll with PAYE/UIF, bookkeeper access levels and the free practice account, the dashboard and overview, reports, the plugin ecosystem, and connecting Hermes over Telegram — a quick reference for getting the most out of your workspace." />
 <link rel="canonical" href="https://atelieros.co.za/help/" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Atelier Help" />
@@ -54,6 +54,7 @@
       <a href="#hud">Atelier HUD</a>
       <a href="#ai-task-tracker">AI Task Tracker</a>
       <a href="#ai-assistant">AI Assistant</a>
+      <a href="#hermes">Hermes</a>
       <a href="#beta-features">Beta features</a>
     </nav>
 
@@ -202,6 +203,21 @@
         <p>Want the Task Tracker to start suggesting follow-ups on its own? Connect your own AI provider — Claude, OpenAI, Gemini, or Grok — under Settings &gt; AI Assistant.</p>
         <p>Your API key is stored securely in its own isolated secret for your business, never shared across tenants, and you can remove it at any time.</p>
         <p>Nothing is sent to an AI provider until you connect one — there's no AI running by default. Once connected, follow-up message drafting (see AI Task Tracker above) uses whichever provider you chose.</p>
+      </section>
+
+      <section id="hermes" class="help-section">
+        <h2><span class="help-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M12 11.2V16M8.5 20c0-2 1.5-3.3 3.5-3.3s3.5 1.3 3.5 3.3"/><path d="M5 9.5L2.5 8M19 9.5L21.5 8"/></svg></span>Hermes</h2>
+        <p>Hermes is your own dedicated AI agent — not shared infrastructure split across every business on Atelier, but one instance that's yours alone, with its own memory of your numbers, your customers, and your patterns. Turn it on and accept the consent step under Settings &gt; Hermes to get its own chat panel in the left nav.</p>
+        <p>Once it's on, Hermes can answer questions about your own data instantly, research the web for real business insight when you ask it to, and raise its own follow-ups when it judges one's worth your attention — drafting a message is as far as it goes on its own; sending it, spending money, or changing anything on your account always waits on your yes first.</p>
+        <h3>Chatting with Hermes over Telegram</h3>
+        <p>You don't have to be in the app to talk to Hermes — once it's linked, you can message it from your phone over Telegram, same conversation and same rules as the in-app chat. Linking takes a minute, one time only:</p>
+        <ol>
+          <li><strong>Open Settings &gt; Hermes</strong> in Atelier and click <strong>Connect Telegram</strong>. You'll get a short code that's valid for 15 minutes.</li>
+          <li><strong>Open Telegram</strong> on your phone or computer and search for <strong>@AtelierOSHermesBot</strong> — this is Atelier's one shared bot, so there's nothing to create or install on your side.</li>
+          <li><strong>Send the bot a message</strong> with <code>/link</code> followed by your code, e.g. <code>/link A1B2C3D4</code>.</li>
+          <li><strong>Look for the confirmation.</strong> The bot replies "Linked to [your business]" — from that point on, anything you send it goes straight to your own Hermes and answers back the same way.</li>
+        </ol>
+        <p>If the code's expired by the time you send it, just go back to Settings &gt; Hermes and generate a new one — nothing else needs redoing. You can unlink at any time from the same place in Settings.</p>
       </section>
 
       <section id="beta-features" class="help-section">
