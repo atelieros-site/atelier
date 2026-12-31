@@ -938,6 +938,8 @@ button.art-bubble-avatar {
   flex-shrink: 0;
   border-right: 1px solid var(--line);
   padding-right: 20px;
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
 }
 .help-sidebar a {
   padding: 8px 10px;
@@ -964,6 +966,8 @@ button.art-bubble-avatar {
     position: static;
     flex-direction: row;
     overflow-x: auto;
+    overflow-y: visible;
+    max-height: none;
     border-right: none;
     border-bottom: 1px solid var(--line);
     padding: 0 0 12px;
