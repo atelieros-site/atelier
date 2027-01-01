@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Atelier Help — How It Works, Quotes & Invoices, Payroll, Bookkeepers, Plugins</title>
-<meta name="description" content="How Atelier works: quotes and invoices, payroll with PAYE/UIF, bookkeeper access levels and the free practice account, the dashboard and overview, reports, the plugin ecosystem, and connecting Hermes over Telegram — a quick reference for getting the most out of your workspace." />
+<title>Atelier Help — How It Works, Quotes & Invoices, Payroll, Bookkeepers, Plugins, WhatsApp</title>
+<meta name="description" content="How Atelier works: quotes and invoices, payroll with PAYE/UIF, bookkeeper access levels and the free practice account, the dashboard and overview, reports, the plugin ecosystem, connecting your own WhatsApp Business number, and connecting Hermes over Telegram — a quick reference for getting the most out of your workspace." />
 <link rel="canonical" href="https://atelieros.co.za/help/" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Atelier Help" />
@@ -54,6 +54,7 @@
       <a href="#hud">Atelier HUD</a>
       <a href="#ai-task-tracker">AI Task Tracker</a>
       <a href="#ai-assistant">AI Assistant</a>
+      <a href="#whatsapp">WhatsApp</a>
       <a href="#hermes">Hermes</a>
       <a href="#tripspace">Publish to TripSpace</a>
       <a href="#two-factor">Two-factor authentication</a>
@@ -116,6 +117,7 @@
           <li><strong>Booking Calendar</strong> — let customers pick an available date themselves from a link on their quote.</li>
           <li><strong>SMS Notifications</strong> — send quote, invoice, and reminder messages by SMS as well as email.</li>
           <li><strong>Email Credits</strong> — extra monthly allowance for reminder and follow-up emails beyond the free tier.</li>
+          <li><strong>AI Document Drafting</strong> — chat with your own connected AI key to draft proposals, contracts, letters and reports, then save straight into My Documents as a PDF.</li>
         </ul>
         <p>More plugins are added over time as new trades and workflows come on board. Have an idea? <a href="mailto:support@atelieros.co.za">Tell us what you'd like to see</a>.</p>
       </section>
@@ -206,6 +208,15 @@
         <p>Want the Task Tracker to start suggesting follow-ups on its own? Connect your own AI provider — Claude, OpenAI, Gemini, or Grok — under Settings &gt; AI Assistant.</p>
         <p>Your API key is stored securely in its own isolated secret for your business, never shared across tenants, and you can remove it at any time.</p>
         <p>Nothing is sent to an AI provider until you connect one — there's no AI running by default. Once connected, follow-up message drafting (see AI Task Tracker above) uses whichever provider you chose.</p>
+      </section>
+
+      <section id="whatsapp" class="help-section">
+        <h2><span class="help-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg></span>WhatsApp</h2>
+        <p>The WhatsApp plugin gives you a dedicated WhatsApp inbox right inside Atelier — connected to your own WhatsApp Business number, not a shared Atelier identity. It talks to Meta's WhatsApp Cloud API directly, with no third-party BSP markup sitting between you and Meta's own per-message cost.</p>
+        <p>Turn it on from the <strong>Store</strong> and pick a tier (Starter, Growth or Pro — see <a href="/pricing/">pricing</a> for message allowances), then open the new <strong>WhatsApp</strong> item in the sidebar to connect your number. You'll need a free Meta Developer account and a WhatsApp Business app — the connect screen walks you through getting your Phone Number ID, WhatsApp Business Account ID and an access token, and verifies all three against Meta before saving.</p>
+        <p>Once connected, messages a customer sends to your number show up live in the inbox, grouped by conversation, and you reply from the same screen. Sent messages show the same tick convention as WhatsApp itself: one grey check means sent, two grey checks means delivered, two blue checks means read.</p>
+        <p>Need to rotate your access token or fix a phone number/WABA ID later? Open the WhatsApp page and click <strong>Settings</strong> — it reopens the same connect form, pre-filled, so nothing needs to be set up from scratch again. The same screen also has a <strong>Disconnect</strong> option if you ever need to unlink the number.</p>
+        <p>Only an owner or franchise admin can connect or update WhatsApp credentials.</p>
       </section>
 
       <section id="hermes" class="help-section">
