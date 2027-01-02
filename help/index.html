@@ -232,6 +232,27 @@
           <li><strong>Look for the confirmation.</strong> The bot replies "Linked to [your business]" — from that point on, anything you send it goes straight to your own Hermes and answers back the same way.</li>
         </ol>
         <p>If the code's expired by the time you send it, just go back to Settings &gt; Hermes and generate a new one — nothing else needs redoing. You can unlink at any time from the same place in Settings.</p>
+        <h3>Pricing: Low vs. Scaling</h3>
+        <p>Hermes runs on its own dedicated compute — not a shared pool — so its pricing reflects the actual machine behind your chat, not a flat per-seat fee. There are two plans, from the <strong>Store</strong>:</p>
+        <ul>
+          <li><strong>Low</strong> — a fixed monthly price for a small instance that stays warm, well suited to occasional questions and lighter day-to-day use.</li>
+          <li><strong>Scaling</strong> — a slider with three positions, each stepping up to a larger instance for real extra power at a higher (but still fixed, no surprise-billing) monthly price — suited to heavier or more constant use.</li>
+        </ul>
+        <p>Whichever plan you're on, Atelier tracks Hermes's running cost against an internal usage cap for that plan. If a month's usage is about to cross it, Hermes pauses itself rather than running up a cost beyond what you signed up for — you'll see a usage banner in the chat, and can top up or wait for the next billing cycle.</p>
+        <h3>Turning Hermes off and back on</h3>
+        <p>You can disconnect Hermes at any time from the <strong>Store</strong>. Once disconnected, its item disappears from your left sidebar — there's nothing stuck showing "paused" or "usage is up" once you've actually turned it off.</p>
+        <p>Nothing is lost when you do: your whole conversation history, its instruction sheet, its enabled tools, its provider key, and any linked extended memory (below) all stay exactly as they were. Reactivating — from <strong>Settings &gt; Hermes</strong> or the Store — picks up right where you left off, not a fresh start.</p>
+        <h3>Extended memory — linking a GitHub repo</h3>
+        <p>Beyond its own built-in memory, Hermes can optionally read and write to one private GitHub repository you link yourself, as a second, durable place for it to keep notes — customer preferences, standing instructions, drafts, anything in plain text you want it to remember long-term and refer back to. This is off by default; turn it on under <strong>Settings &gt; Hermes &gt; Extended memory</strong>.</p>
+        <p>Linking takes a minute:</p>
+        <ol>
+          <li><strong>Create a new, empty, private repository</strong> on GitHub just for this — don't reuse one that already holds other work.</li>
+          <li><strong>Create a fine-grained personal access token</strong> on GitHub, scoped to only that one repository, with its "Contents" permission set to <strong>Read and write</strong>. Nothing else is needed.</li>
+          <li><strong>Paste the repo (as <code>owner/repo-name</code>) and the token</strong> into Settings &gt; Hermes &gt; Extended memory, and click Link. Atelier checks the token live against GitHub before accepting it — it will refuse a public repo or a token without write access, so you can't end up silently stuck.</li>
+          <li><strong>Turn the "Extended memory" tool on</strong> in the tool list further down the same page.</li>
+        </ol>
+        <p><strong>What's safe to store there, and what isn't:</strong> treat it like any other plain-text notes file — good for context and memory, never for secrets. Don't put passwords, API keys, card numbers, bank or account details, or anything you wouldn't want sitting in a plain-text file on a server outside your own control. Hermes itself is blocked from ever reading or writing anything under a repo's <code>.git/</code> or <code>.github/</code> folders, so it can't touch the repo's own history or any GitHub Actions workflows in it.</p>
+        <p>Your token is stored encrypted and is never shown again after you paste it in — only its last 4 characters are kept, for you to confirm which one is linked. You can unlink at any time from the same place in Settings; this deletes the stored token but leaves the repo itself, and everything Hermes wrote to it, untouched.</p>
       </section>
 
       <section id="tripspace" class="help-section">
